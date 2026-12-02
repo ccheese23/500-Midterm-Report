@@ -1,0 +1,73 @@
+{
+  "selection_metric": "validation AUROC (tie-breaker: validation AUPRC)",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "models": {
+    "Majority-class baseline": {
+      "rule": "predict pneumonia (1)",
+      "score": 0.7409226826142674
+    },
+    "Logistic regression": {
+      "C": 0.01,
+      "class_weight": "balanced",
+      "features": "32x32 standardized pixels"
+    },
+    "Support vector machine": {
+      "C": 10.0,
+      "class_weight": "balanced",
+      "features": "32x32 standardized pixels"
+    },
+    "CNN from scratch": {
+      "learning_rate": 0.0003,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "loss": "class-weighted cross-entropy",
+      "batch_size": 32,
+      "max_epochs": 30,
+      "early_stopping": "patience 6 on validation AUROC",
+      "lr_schedule": "ReduceLROnPlateau x0.5, patience 2",
+      "augmentation": "training only (rotation 5 deg, translation 3%, brightness/contrast 10%)",
+      "pretrained": "none",
+      "mixed_precision": true
+    },
+    "ResNet-18": {
+      "learning_rate": 0.0001,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "loss": "class-weighted cross-entropy",
+      "batch_size": 32,
+      "max_epochs": 15,
+      "early_stopping": "patience 4 on validation AUROC",
+      "lr_schedule": "ReduceLROnPlateau x0.5, patience 2",
+      "augmentation": "training only (rotation 5 deg, translation 3%, brightness/contrast 10%)",
+      "pretrained": "ImageNet",
+      "mixed_precision": true
+    },
+    "DenseNet-121": {
+      "learning_rate": 0.0001,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "loss": "class-weighted cross-entropy",
+      "batch_size": 32,
+      "max_epochs": 15,
+      "early_stopping": "patience 4 on validation AUROC",
+      "lr_schedule": "ReduceLROnPlateau x0.5, patience 2",
+      "augmentation": "training only (rotation 5 deg, translation 3%, brightness/contrast 10%)",
+      "pretrained": "ImageNet",
+      "mixed_precision": true
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "scikit_learn": "1.6.1",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "mixed_precision": true,
+    "smoke_test": false
+  }
+}
