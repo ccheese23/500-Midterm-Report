@@ -1,0 +1,56 @@
+{
+  "rule": "maximize validation sensitivity subject to specificity >= 0.80; ties: higher specificity, then higher threshold; baseline unchanged",
+  "comparison": "mean across seeds; paired case bootstrap of mean seed metrics, fixed seeds; 2000 draws, seed 2026",
+  "model_card_model": "ResNet-18",
+  "model_card_seed": 2026,
+  "thresholds": {
+    "cnn_from_scratch_seed123": 0.052420694,
+    "cnn_from_scratch_seed2026": 0.1238615,
+    "cnn_from_scratch_seed42": 0.056563936,
+    "densenet121_seed123": 0.020846471,
+    "densenet121_seed2026": 0.052363202,
+    "densenet121_seed42": 0.0014491404,
+    "logistic_regression_seed123": 0.0807000933577924,
+    "logistic_regression_seed2026": 0.0807000933577924,
+    "logistic_regression_seed42": 0.0807000933577924,
+    "majorityclass_baseline": null,
+    "resnet18_seed123": 0.023072487,
+    "resnet18_seed2026": 0.067721605,
+    "resnet18_seed42": 0.010554388,
+    "support_vector_machine_seed123": -0.1210370457708034,
+    "support_vector_machine_seed2026": -0.1210370457708034,
+    "support_vector_machine_seed42": -0.1210370457708034
+  },
+  "validation_rank": [
+    {
+      "model": "ResNet-18",
+      "auroc": 0.9995874194674537,
+      "auprc": 0.9998570197027797
+    },
+    {
+      "model": "DenseNet-121",
+      "auroc": 0.9995049033609446,
+      "auprc": 0.9998299127169328
+    },
+    {
+      "model": "CNN from scratch",
+      "auroc": 0.9982417721920722,
+      "auprc": 0.9994065776648404
+    },
+    {
+      "model": "Support vector machine",
+      "auroc": 0.9967437874892888,
+      "auprc": 0.9988856142780503
+    },
+    {
+      "model": "Logistic regression",
+      "auroc": 0.9918499476340094,
+      "auprc": 0.9972308081857847
+    },
+    {
+      "model": "Majority-class baseline",
+      "auroc": 0.5,
+      "auprc": 0.7423664122137404
+    }
+  ]
+}

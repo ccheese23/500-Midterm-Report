@@ -1,0 +1,1549 @@
+run,model,seed,image_index,label,prediction,score,error
+cnn_from_scratch_seed123,CNN from scratch,123.0,1,0,1,0.9967775,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,9,0,1,0.99433124,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,44,0,1,0.13198632,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,67,0,1,0.99965215,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,71,0,1,0.7555347,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,78,0,1,0.8895491,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,88,1,0,0.040347595,FN
+cnn_from_scratch_seed123,CNN from scratch,123.0,91,0,1,0.985393,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,103,0,1,0.99508154,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,107,0,1,0.06690481,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,112,0,1,0.16474162,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,114,0,1,0.1523339,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,125,0,1,0.89263815,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,131,0,1,0.56078386,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,146,0,1,0.05839439,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,161,0,1,0.21997759,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,165,0,1,0.5272249,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,185,0,1,0.73409265,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,187,0,1,0.13897882,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,195,0,1,0.9619731,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,199,0,1,0.058700103,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,217,0,1,0.8344615,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,232,0,1,0.9876775,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,282,0,1,0.089355335,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,293,0,1,0.05700899,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,307,0,1,0.9998784,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,309,0,1,0.054820035,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,317,0,1,0.060530666,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,349,0,1,0.8510779,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,356,0,1,0.9225978,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,368,0,1,0.14998142,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,370,0,1,0.75103426,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,380,0,1,0.9996437,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,391,0,1,0.11646232,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,423,0,1,0.9157402,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,457,0,1,0.053709976,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,463,0,1,0.32751536,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,469,0,1,0.18941638,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,476,0,1,0.9511727,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,485,0,1,0.15626335,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,505,0,1,0.999992,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,510,0,1,0.9832282,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,514,0,1,0.098870024,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,535,0,1,0.25871488,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,542,0,1,0.2129461,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,548,0,1,0.28796273,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,572,0,1,0.44934636,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,577,0,1,0.16389623,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,588,0,1,0.11163863,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,593,0,1,0.057016894,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,607,0,1,0.27086875,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,611,0,1,0.9952068,FP
+cnn_from_scratch_seed123,CNN from scratch,123.0,620,0,1,0.19270095,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,1,0,1,0.9989335,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,9,0,1,0.99730265,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,38,0,1,0.32830292,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,67,0,1,0.99994886,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,71,0,1,0.6741055,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,72,0,1,0.12769723,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,78,0,1,0.6402896,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,83,0,1,0.18322869,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,88,1,0,0.073544204,FN
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,91,0,1,0.9805284,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,103,0,1,0.9999677,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,112,0,1,0.40152705,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,114,0,1,0.3860102,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,125,0,1,0.90342295,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,128,0,1,0.7264281,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,131,0,1,0.32665202,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,133,0,1,0.24428818,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,139,0,1,0.20283689,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,146,0,1,0.22543491,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,150,0,1,0.14782496,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,161,0,1,0.64034027,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,165,0,1,0.9324965,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,185,0,1,0.29011634,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,195,0,1,0.97697836,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,217,0,1,0.760649,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,229,0,1,0.19066973,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,231,0,1,0.20146151,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,232,0,1,0.97281927,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,282,0,1,0.462175,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,307,0,1,0.99938536,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,339,0,1,0.28007606,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,349,0,1,0.75539356,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,356,0,1,0.9884638,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,368,0,1,0.4101547,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,370,0,1,0.93432856,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,378,0,1,0.5695431,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,380,0,1,0.99988794,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,386,0,1,0.6364078,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,423,0,1,0.9191744,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,457,0,1,0.44446525,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,463,0,1,0.70038134,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,469,0,1,0.21091409,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,476,0,1,0.967528,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,485,0,1,0.5610649,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,505,0,1,0.99997234,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,510,0,1,0.9996245,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,542,0,1,0.33394295,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,548,0,1,0.8162691,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,572,0,1,0.4738686,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,577,0,1,0.98267454,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,607,0,1,0.33487836,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,611,0,1,0.99623823,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,620,0,1,0.27726722,FP
+cnn_from_scratch_seed2026,CNN from scratch,2026.0,621,0,1,0.17912254,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,1,0,1,0.99929917,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,9,0,1,0.96301514,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,38,0,1,0.51813316,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,39,0,1,0.15255038,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,44,0,1,0.5357609,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,67,0,1,0.999841,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,71,0,1,0.5113674,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,78,0,1,0.20085794,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,88,1,0,0.04757761,FN
+cnn_from_scratch_seed42,CNN from scratch,42.0,91,0,1,0.922221,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,103,0,1,0.9993882,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,107,0,1,0.071318366,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,112,0,1,0.24010402,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,114,0,1,0.15443927,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,125,0,1,0.8370011,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,128,0,1,0.75818217,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,131,0,1,0.9369902,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,133,0,1,0.15360701,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,139,0,1,0.18832333,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,147,0,1,0.2521629,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,161,0,1,0.5573363,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,165,0,1,0.52261835,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,179,0,1,0.17634696,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,185,0,1,0.08653082,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,195,0,1,0.9128556,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,217,0,1,0.84867436,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,229,0,1,0.14641008,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,232,0,1,0.97116244,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,243,0,1,0.067478344,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,282,0,1,0.27180243,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,293,0,1,0.05733204,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,307,0,1,0.9938047,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,313,0,1,0.21491417,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,339,0,1,0.7590455,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,349,0,1,0.42992032,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,356,0,1,0.9905518,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,368,0,1,0.08906847,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,370,0,1,0.9839802,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,378,0,1,0.46379665,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,380,0,1,0.995926,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,386,0,1,0.33726573,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,411,0,1,0.06539007,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,423,0,1,0.9209409,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,456,0,1,0.18680227,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,457,0,1,0.128394,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,463,0,1,0.8270232,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,469,0,1,0.16440643,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,476,0,1,0.97377634,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,485,0,1,0.7109313,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,492,0,1,0.24676964,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,505,0,1,0.9990086,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,510,0,1,0.99998224,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,535,0,1,0.083089605,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,542,0,1,0.16811264,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,548,0,1,0.4913236,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,553,0,1,0.058448244,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,572,0,1,0.31542087,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,577,0,1,0.55075073,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,607,0,1,0.95298094,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,611,0,1,0.9659115,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,620,0,1,0.14114152,FP
+cnn_from_scratch_seed42,CNN from scratch,42.0,621,0,1,0.30506524,FP
+densenet121_seed123,DenseNet-121,123.0,1,0,1,0.97979295,FP
+densenet121_seed123,DenseNet-121,123.0,9,0,1,0.9984571,FP
+densenet121_seed123,DenseNet-121,123.0,28,0,1,0.05111491,FP
+densenet121_seed123,DenseNet-121,123.0,30,0,1,0.04402495,FP
+densenet121_seed123,DenseNet-121,123.0,38,0,1,0.047982663,FP
+densenet121_seed123,DenseNet-121,123.0,44,0,1,0.44148955,FP
+densenet121_seed123,DenseNet-121,123.0,61,0,1,0.072170034,FP
+densenet121_seed123,DenseNet-121,123.0,67,0,1,0.985277,FP
+densenet121_seed123,DenseNet-121,123.0,68,0,1,0.22623669,FP
+densenet121_seed123,DenseNet-121,123.0,71,0,1,0.5935709,FP
+densenet121_seed123,DenseNet-121,123.0,77,0,1,0.03978398,FP
+densenet121_seed123,DenseNet-121,123.0,78,0,1,0.39889964,FP
+densenet121_seed123,DenseNet-121,123.0,85,0,1,0.109325804,FP
+densenet121_seed123,DenseNet-121,123.0,91,0,1,0.8278342,FP
+densenet121_seed123,DenseNet-121,123.0,103,0,1,0.99991703,FP
+densenet121_seed123,DenseNet-121,123.0,107,0,1,0.32935852,FP
+densenet121_seed123,DenseNet-121,123.0,112,0,1,0.024651123,FP
+densenet121_seed123,DenseNet-121,123.0,114,0,1,0.08816481,FP
+densenet121_seed123,DenseNet-121,123.0,123,0,1,0.038709924,FP
+densenet121_seed123,DenseNet-121,123.0,125,0,1,0.9245382,FP
+densenet121_seed123,DenseNet-121,123.0,131,0,1,0.6691865,FP
+densenet121_seed123,DenseNet-121,123.0,133,0,1,0.041372683,FP
+densenet121_seed123,DenseNet-121,123.0,139,0,1,0.29993358,FP
+densenet121_seed123,DenseNet-121,123.0,147,0,1,0.055555467,FP
+densenet121_seed123,DenseNet-121,123.0,150,0,1,0.03849311,FP
+densenet121_seed123,DenseNet-121,123.0,161,0,1,0.16864048,FP
+densenet121_seed123,DenseNet-121,123.0,165,0,1,0.9687556,FP
+densenet121_seed123,DenseNet-121,123.0,179,0,1,0.13502593,FP
+densenet121_seed123,DenseNet-121,123.0,185,0,1,0.7254632,FP
+densenet121_seed123,DenseNet-121,123.0,187,0,1,0.042544983,FP
+densenet121_seed123,DenseNet-121,123.0,191,0,1,0.03258197,FP
+densenet121_seed123,DenseNet-121,123.0,195,0,1,0.8361713,FP
+densenet121_seed123,DenseNet-121,123.0,199,0,1,0.023203062,FP
+densenet121_seed123,DenseNet-121,123.0,217,0,1,0.6993285,FP
+densenet121_seed123,DenseNet-121,123.0,221,0,1,0.023631629,FP
+densenet121_seed123,DenseNet-121,123.0,229,0,1,0.48592332,FP
+densenet121_seed123,DenseNet-121,123.0,232,0,1,0.7286262,FP
+densenet121_seed123,DenseNet-121,123.0,239,0,1,0.021718113,FP
+densenet121_seed123,DenseNet-121,123.0,243,0,1,0.22856636,FP
+densenet121_seed123,DenseNet-121,123.0,255,0,1,0.039172318,FP
+densenet121_seed123,DenseNet-121,123.0,285,0,1,0.02691189,FP
+densenet121_seed123,DenseNet-121,123.0,292,0,1,0.021717178,FP
+densenet121_seed123,DenseNet-121,123.0,293,0,1,0.58019334,FP
+densenet121_seed123,DenseNet-121,123.0,307,0,1,0.9900857,FP
+densenet121_seed123,DenseNet-121,123.0,309,0,1,0.28655547,FP
+densenet121_seed123,DenseNet-121,123.0,317,0,1,0.03760311,FP
+densenet121_seed123,DenseNet-121,123.0,339,0,1,0.038180254,FP
+densenet121_seed123,DenseNet-121,123.0,349,0,1,0.71657276,FP
+densenet121_seed123,DenseNet-121,123.0,368,0,1,0.84672534,FP
+densenet121_seed123,DenseNet-121,123.0,370,0,1,0.5310166,FP
+densenet121_seed123,DenseNet-121,123.0,380,0,1,0.97898644,FP
+densenet121_seed123,DenseNet-121,123.0,385,0,1,0.030057136,FP
+densenet121_seed123,DenseNet-121,123.0,386,0,1,0.87755007,FP
+densenet121_seed123,DenseNet-121,123.0,391,0,1,0.24066922,FP
+densenet121_seed123,DenseNet-121,123.0,410,0,1,0.029025897,FP
+densenet121_seed123,DenseNet-121,123.0,423,0,1,0.50382656,FP
+densenet121_seed123,DenseNet-121,123.0,441,0,1,0.08257372,FP
+densenet121_seed123,DenseNet-121,123.0,457,0,1,0.07029977,FP
+densenet121_seed123,DenseNet-121,123.0,463,0,1,0.19648755,FP
+densenet121_seed123,DenseNet-121,123.0,469,0,1,0.3677065,FP
+densenet121_seed123,DenseNet-121,123.0,476,0,1,0.3223045,FP
+densenet121_seed123,DenseNet-121,123.0,505,0,1,0.96237236,FP
+densenet121_seed123,DenseNet-121,123.0,510,0,1,0.81109726,FP
+densenet121_seed123,DenseNet-121,123.0,514,0,1,0.03591119,FP
+densenet121_seed123,DenseNet-121,123.0,529,0,1,0.107017405,FP
+densenet121_seed123,DenseNet-121,123.0,535,0,1,0.11810384,FP
+densenet121_seed123,DenseNet-121,123.0,542,0,1,0.33482993,FP
+densenet121_seed123,DenseNet-121,123.0,548,0,1,0.20082754,FP
+densenet121_seed123,DenseNet-121,123.0,553,0,1,0.05107451,FP
+densenet121_seed123,DenseNet-121,123.0,565,0,1,0.02709458,FP
+densenet121_seed123,DenseNet-121,123.0,572,0,1,0.6419309,FP
+densenet121_seed123,DenseNet-121,123.0,577,0,1,0.5671868,FP
+densenet121_seed123,DenseNet-121,123.0,593,0,1,0.23619345,FP
+densenet121_seed123,DenseNet-121,123.0,607,0,1,0.9631992,FP
+densenet121_seed123,DenseNet-121,123.0,611,0,1,0.9781261,FP
+densenet121_seed123,DenseNet-121,123.0,620,0,1,0.043429255,FP
+densenet121_seed2026,DenseNet-121,2026.0,1,0,1,0.99698955,FP
+densenet121_seed2026,DenseNet-121,2026.0,9,0,1,0.999874,FP
+densenet121_seed2026,DenseNet-121,2026.0,28,0,1,0.32262745,FP
+densenet121_seed2026,DenseNet-121,2026.0,38,0,1,0.07663684,FP
+densenet121_seed2026,DenseNet-121,2026.0,39,0,1,0.17783174,FP
+densenet121_seed2026,DenseNet-121,2026.0,44,0,1,0.92776746,FP
+densenet121_seed2026,DenseNet-121,2026.0,61,0,1,0.5062482,FP
+densenet121_seed2026,DenseNet-121,2026.0,67,0,1,0.99985266,FP
+densenet121_seed2026,DenseNet-121,2026.0,68,0,1,0.2519629,FP
+densenet121_seed2026,DenseNet-121,2026.0,71,0,1,0.99342394,FP
+densenet121_seed2026,DenseNet-121,2026.0,77,0,1,0.056996875,FP
+densenet121_seed2026,DenseNet-121,2026.0,78,0,1,0.9159021,FP
+densenet121_seed2026,DenseNet-121,2026.0,85,0,1,0.6626683,FP
+densenet121_seed2026,DenseNet-121,2026.0,91,0,1,0.96880364,FP
+densenet121_seed2026,DenseNet-121,2026.0,103,0,1,0.99981374,FP
+densenet121_seed2026,DenseNet-121,2026.0,125,0,1,0.9796876,FP
+densenet121_seed2026,DenseNet-121,2026.0,131,0,1,0.5390918,FP
+densenet121_seed2026,DenseNet-121,2026.0,133,0,1,0.10432511,FP
+densenet121_seed2026,DenseNet-121,2026.0,147,0,1,0.39714098,FP
+densenet121_seed2026,DenseNet-121,2026.0,161,0,1,0.73683107,FP
+densenet121_seed2026,DenseNet-121,2026.0,165,0,1,0.9489074,FP
+densenet121_seed2026,DenseNet-121,2026.0,179,0,1,0.3490657,FP
+densenet121_seed2026,DenseNet-121,2026.0,185,0,1,0.99294007,FP
+densenet121_seed2026,DenseNet-121,2026.0,187,0,1,0.102844715,FP
+densenet121_seed2026,DenseNet-121,2026.0,195,0,1,0.93382853,FP
+densenet121_seed2026,DenseNet-121,2026.0,217,0,1,0.45773485,FP
+densenet121_seed2026,DenseNet-121,2026.0,229,0,1,0.39908352,FP
+densenet121_seed2026,DenseNet-121,2026.0,231,0,1,0.9554482,FP
+densenet121_seed2026,DenseNet-121,2026.0,232,0,1,0.86863536,FP
+densenet121_seed2026,DenseNet-121,2026.0,239,0,1,0.112190485,FP
+densenet121_seed2026,DenseNet-121,2026.0,285,0,1,0.06780138,FP
+densenet121_seed2026,DenseNet-121,2026.0,293,0,1,0.058041874,FP
+densenet121_seed2026,DenseNet-121,2026.0,307,0,1,0.99993014,FP
+densenet121_seed2026,DenseNet-121,2026.0,339,0,1,0.24282011,FP
+densenet121_seed2026,DenseNet-121,2026.0,345,0,1,0.060612794,FP
+densenet121_seed2026,DenseNet-121,2026.0,349,0,1,0.21606916,FP
+densenet121_seed2026,DenseNet-121,2026.0,356,0,1,0.3206234,FP
+densenet121_seed2026,DenseNet-121,2026.0,368,0,1,0.05245807,FP
+densenet121_seed2026,DenseNet-121,2026.0,370,0,1,0.9851459,FP
+densenet121_seed2026,DenseNet-121,2026.0,378,0,1,0.3321749,FP
+densenet121_seed2026,DenseNet-121,2026.0,380,0,1,0.99867105,FP
+densenet121_seed2026,DenseNet-121,2026.0,386,0,1,0.5925453,FP
+densenet121_seed2026,DenseNet-121,2026.0,391,0,1,0.8346922,FP
+densenet121_seed2026,DenseNet-121,2026.0,423,0,1,0.88137746,FP
+densenet121_seed2026,DenseNet-121,2026.0,457,0,1,0.15663034,FP
+densenet121_seed2026,DenseNet-121,2026.0,469,0,1,0.83062464,FP
+densenet121_seed2026,DenseNet-121,2026.0,476,0,1,0.99125963,FP
+densenet121_seed2026,DenseNet-121,2026.0,485,0,1,0.4107392,FP
+densenet121_seed2026,DenseNet-121,2026.0,505,0,1,0.9974141,FP
+densenet121_seed2026,DenseNet-121,2026.0,510,0,1,0.99879324,FP
+densenet121_seed2026,DenseNet-121,2026.0,514,0,1,0.97775877,FP
+densenet121_seed2026,DenseNet-121,2026.0,535,0,1,0.5993705,FP
+densenet121_seed2026,DenseNet-121,2026.0,542,0,1,0.20786473,FP
+densenet121_seed2026,DenseNet-121,2026.0,548,0,1,0.8425342,FP
+densenet121_seed2026,DenseNet-121,2026.0,572,0,1,0.982209,FP
+densenet121_seed2026,DenseNet-121,2026.0,577,0,1,0.06581541,FP
+densenet121_seed2026,DenseNet-121,2026.0,588,0,1,0.08226559,FP
+densenet121_seed2026,DenseNet-121,2026.0,593,0,1,0.8832214,FP
+densenet121_seed2026,DenseNet-121,2026.0,607,0,1,0.9979845,FP
+densenet121_seed2026,DenseNet-121,2026.0,611,0,1,0.97012556,FP
+densenet121_seed42,DenseNet-121,42.0,1,0,1,0.9982141,FP
+densenet121_seed42,DenseNet-121,42.0,9,0,1,0.99988663,FP
+densenet121_seed42,DenseNet-121,42.0,28,0,1,0.027491158,FP
+densenet121_seed42,DenseNet-121,42.0,38,0,1,0.030395947,FP
+densenet121_seed42,DenseNet-121,42.0,39,0,1,0.003928565,FP
+densenet121_seed42,DenseNet-121,42.0,44,0,1,0.9983962,FP
+densenet121_seed42,DenseNet-121,42.0,54,0,1,0.0025722345,FP
+densenet121_seed42,DenseNet-121,42.0,57,0,1,0.0032243414,FP
+densenet121_seed42,DenseNet-121,42.0,61,0,1,0.12633161,FP
+densenet121_seed42,DenseNet-121,42.0,67,0,1,0.9996661,FP
+densenet121_seed42,DenseNet-121,42.0,68,0,1,0.9612601,FP
+densenet121_seed42,DenseNet-121,42.0,71,0,1,0.9986467,FP
+densenet121_seed42,DenseNet-121,42.0,78,0,1,0.06463678,FP
+densenet121_seed42,DenseNet-121,42.0,85,0,1,0.02557798,FP
+densenet121_seed42,DenseNet-121,42.0,91,0,1,0.843907,FP
+densenet121_seed42,DenseNet-121,42.0,103,0,1,0.99999166,FP
+densenet121_seed42,DenseNet-121,42.0,107,0,1,0.1840068,FP
+densenet121_seed42,DenseNet-121,42.0,112,0,1,0.046951026,FP
+densenet121_seed42,DenseNet-121,42.0,114,0,1,0.015059092,FP
+densenet121_seed42,DenseNet-121,42.0,118,0,1,0.039542206,FP
+densenet121_seed42,DenseNet-121,42.0,123,0,1,0.88573533,FP
+densenet121_seed42,DenseNet-121,42.0,125,0,1,0.9914814,FP
+densenet121_seed42,DenseNet-121,42.0,128,0,1,0.008239471,FP
+densenet121_seed42,DenseNet-121,42.0,131,0,1,0.99507195,FP
+densenet121_seed42,DenseNet-121,42.0,133,0,1,0.6478196,FP
+densenet121_seed42,DenseNet-121,42.0,144,0,1,0.0063462183,FP
+densenet121_seed42,DenseNet-121,42.0,147,0,1,0.007643034,FP
+densenet121_seed42,DenseNet-121,42.0,150,0,1,0.020623894,FP
+densenet121_seed42,DenseNet-121,42.0,161,0,1,0.9482899,FP
+densenet121_seed42,DenseNet-121,42.0,164,0,1,0.0025616856,FP
+densenet121_seed42,DenseNet-121,42.0,165,0,1,0.7156562,FP
+densenet121_seed42,DenseNet-121,42.0,179,0,1,0.049296167,FP
+densenet121_seed42,DenseNet-121,42.0,185,0,1,0.9172218,FP
+densenet121_seed42,DenseNet-121,42.0,187,0,1,0.053689104,FP
+densenet121_seed42,DenseNet-121,42.0,191,0,1,0.018137632,FP
+densenet121_seed42,DenseNet-121,42.0,195,0,1,0.9387644,FP
+densenet121_seed42,DenseNet-121,42.0,199,0,1,0.03464216,FP
+densenet121_seed42,DenseNet-121,42.0,208,0,1,0.010656306,FP
+densenet121_seed42,DenseNet-121,42.0,217,0,1,0.9010266,FP
+densenet121_seed42,DenseNet-121,42.0,229,0,1,0.048418622,FP
+densenet121_seed42,DenseNet-121,42.0,231,0,1,0.043817464,FP
+densenet121_seed42,DenseNet-121,42.0,232,0,1,0.98474926,FP
+densenet121_seed42,DenseNet-121,42.0,239,0,1,0.01492195,FP
+densenet121_seed42,DenseNet-121,42.0,240,0,1,0.001586688,FP
+densenet121_seed42,DenseNet-121,42.0,243,0,1,0.0015410543,FP
+densenet121_seed42,DenseNet-121,42.0,255,0,1,0.0037330484,FP
+densenet121_seed42,DenseNet-121,42.0,282,0,1,0.017953983,FP
+densenet121_seed42,DenseNet-121,42.0,285,0,1,0.046531066,FP
+densenet121_seed42,DenseNet-121,42.0,292,0,1,0.002362707,FP
+densenet121_seed42,DenseNet-121,42.0,293,0,1,0.009897666,FP
+densenet121_seed42,DenseNet-121,42.0,307,0,1,0.9996693,FP
+densenet121_seed42,DenseNet-121,42.0,309,0,1,0.008282115,FP
+densenet121_seed42,DenseNet-121,42.0,312,0,1,0.0018109237,FP
+densenet121_seed42,DenseNet-121,42.0,313,0,1,0.0015287538,FP
+densenet121_seed42,DenseNet-121,42.0,317,0,1,0.13520047,FP
+densenet121_seed42,DenseNet-121,42.0,338,0,1,0.21411692,FP
+densenet121_seed42,DenseNet-121,42.0,339,0,1,0.6982056,FP
+densenet121_seed42,DenseNet-121,42.0,345,0,1,0.0078547895,FP
+densenet121_seed42,DenseNet-121,42.0,349,0,1,0.9882406,FP
+densenet121_seed42,DenseNet-121,42.0,356,0,1,0.15941916,FP
+densenet121_seed42,DenseNet-121,42.0,368,0,1,0.007185915,FP
+densenet121_seed42,DenseNet-121,42.0,370,0,1,0.9976649,FP
+densenet121_seed42,DenseNet-121,42.0,378,0,1,0.12149808,FP
+densenet121_seed42,DenseNet-121,42.0,380,0,1,0.9998197,FP
+densenet121_seed42,DenseNet-121,42.0,385,0,1,0.002838219,FP
+densenet121_seed42,DenseNet-121,42.0,386,0,1,0.7318753,FP
+densenet121_seed42,DenseNet-121,42.0,390,0,1,0.019032748,FP
+densenet121_seed42,DenseNet-121,42.0,391,0,1,0.096764326,FP
+densenet121_seed42,DenseNet-121,42.0,394,0,1,0.012876954,FP
+densenet121_seed42,DenseNet-121,42.0,398,0,1,0.0015033252,FP
+densenet121_seed42,DenseNet-121,42.0,423,0,1,0.87889594,FP
+densenet121_seed42,DenseNet-121,42.0,441,0,1,0.027384527,FP
+densenet121_seed42,DenseNet-121,42.0,450,0,1,0.0022736841,FP
+densenet121_seed42,DenseNet-121,42.0,463,0,1,0.34594366,FP
+densenet121_seed42,DenseNet-121,42.0,469,0,1,0.22390081,FP
+densenet121_seed42,DenseNet-121,42.0,470,0,1,0.008150033,FP
+densenet121_seed42,DenseNet-121,42.0,476,0,1,0.9891879,FP
+densenet121_seed42,DenseNet-121,42.0,485,0,1,0.52609754,FP
+densenet121_seed42,DenseNet-121,42.0,492,0,1,0.006257855,FP
+densenet121_seed42,DenseNet-121,42.0,501,0,1,0.0024008662,FP
+densenet121_seed42,DenseNet-121,42.0,505,0,1,0.91677964,FP
+densenet121_seed42,DenseNet-121,42.0,510,0,1,0.9994605,FP
+densenet121_seed42,DenseNet-121,42.0,514,0,1,0.99759895,FP
+densenet121_seed42,DenseNet-121,42.0,519,0,1,0.018417042,FP
+densenet121_seed42,DenseNet-121,42.0,531,0,1,0.003086231,FP
+densenet121_seed42,DenseNet-121,42.0,535,0,1,0.029419625,FP
+densenet121_seed42,DenseNet-121,42.0,540,0,1,0.0019401975,FP
+densenet121_seed42,DenseNet-121,42.0,542,0,1,0.101814926,FP
+densenet121_seed42,DenseNet-121,42.0,548,0,1,0.2215663,FP
+densenet121_seed42,DenseNet-121,42.0,553,0,1,0.0071207713,FP
+densenet121_seed42,DenseNet-121,42.0,565,0,1,0.0026630955,FP
+densenet121_seed42,DenseNet-121,42.0,572,0,1,0.96899587,FP
+densenet121_seed42,DenseNet-121,42.0,577,0,1,0.9110913,FP
+densenet121_seed42,DenseNet-121,42.0,593,0,1,0.97144383,FP
+densenet121_seed42,DenseNet-121,42.0,607,0,1,0.99864656,FP
+densenet121_seed42,DenseNet-121,42.0,611,0,1,0.9979267,FP
+densenet121_seed42,DenseNet-121,42.0,620,0,1,0.24043347,FP
+densenet121_seed42,DenseNet-121,42.0,621,0,1,0.15437388,FP
+logistic_regression_seed123,Logistic regression,123.0,1,0,1,0.9987650542886104,FP
+logistic_regression_seed123,Logistic regression,123.0,9,0,1,0.9939891320599448,FP
+logistic_regression_seed123,Logistic regression,123.0,28,0,1,0.6777895933387892,FP
+logistic_regression_seed123,Logistic regression,123.0,30,0,1,0.8513008368673866,FP
+logistic_regression_seed123,Logistic regression,123.0,38,0,1,0.1422634636041726,FP
+logistic_regression_seed123,Logistic regression,123.0,39,0,1,0.6276776906875617,FP
+logistic_regression_seed123,Logistic regression,123.0,43,0,1,0.2035064114675845,FP
+logistic_regression_seed123,Logistic regression,123.0,44,0,1,0.9809330673488472,FP
+logistic_regression_seed123,Logistic regression,123.0,57,0,1,0.1562974119105553,FP
+logistic_regression_seed123,Logistic regression,123.0,58,0,1,0.3914057230773933,FP
+logistic_regression_seed123,Logistic regression,123.0,61,0,1,0.7642760860448752,FP
+logistic_regression_seed123,Logistic regression,123.0,67,0,1,0.9780382743583584,FP
+logistic_regression_seed123,Logistic regression,123.0,68,0,1,0.2282250404180498,FP
+logistic_regression_seed123,Logistic regression,123.0,71,0,1,0.9998424884233664,FP
+logistic_regression_seed123,Logistic regression,123.0,72,0,1,0.3792665256333946,FP
+logistic_regression_seed123,Logistic regression,123.0,77,0,1,0.1433077351442461,FP
+logistic_regression_seed123,Logistic regression,123.0,78,0,1,0.7257298170769487,FP
+logistic_regression_seed123,Logistic regression,123.0,83,0,1,0.988052818944196,FP
+logistic_regression_seed123,Logistic regression,123.0,85,0,1,0.1940795083320927,FP
+logistic_regression_seed123,Logistic regression,123.0,91,0,1,0.9938520982359808,FP
+logistic_regression_seed123,Logistic regression,123.0,103,0,1,0.9985924670426124,FP
+logistic_regression_seed123,Logistic regression,123.0,106,0,1,0.1328541887741421,FP
+logistic_regression_seed123,Logistic regression,123.0,107,0,1,0.997773813143996,FP
+logistic_regression_seed123,Logistic regression,123.0,109,0,1,0.3981607339877994,FP
+logistic_regression_seed123,Logistic regression,123.0,118,0,1,0.0885653858352663,FP
+logistic_regression_seed123,Logistic regression,123.0,123,0,1,0.842063928006073,FP
+logistic_regression_seed123,Logistic regression,123.0,125,0,1,0.9763991007860116,FP
+logistic_regression_seed123,Logistic regression,123.0,126,0,1,0.7100520161992365,FP
+logistic_regression_seed123,Logistic regression,123.0,128,0,1,0.2289731204460391,FP
+logistic_regression_seed123,Logistic regression,123.0,131,0,1,0.615827711225869,FP
+logistic_regression_seed123,Logistic regression,123.0,133,0,1,0.7235174142563281,FP
+logistic_regression_seed123,Logistic regression,123.0,139,0,1,0.5157506490457476,FP
+logistic_regression_seed123,Logistic regression,123.0,142,0,1,0.1603748021791659,FP
+logistic_regression_seed123,Logistic regression,123.0,144,0,1,0.6222960839118246,FP
+logistic_regression_seed123,Logistic regression,123.0,146,0,1,0.3921301339584566,FP
+logistic_regression_seed123,Logistic regression,123.0,147,0,1,0.8922875516998583,FP
+logistic_regression_seed123,Logistic regression,123.0,150,0,1,0.913747973908392,FP
+logistic_regression_seed123,Logistic regression,123.0,161,0,1,0.6917041725260779,FP
+logistic_regression_seed123,Logistic regression,123.0,165,0,1,0.9999999999995646,FP
+logistic_regression_seed123,Logistic regression,123.0,166,0,1,0.1362299750272343,FP
+logistic_regression_seed123,Logistic regression,123.0,174,0,1,0.136638496729351,FP
+logistic_regression_seed123,Logistic regression,123.0,177,0,1,0.2529677546973026,FP
+logistic_regression_seed123,Logistic regression,123.0,179,0,1,0.805176266157176,FP
+logistic_regression_seed123,Logistic regression,123.0,185,0,1,0.8935519055216193,FP
+logistic_regression_seed123,Logistic regression,123.0,187,0,1,0.2341151394816462,FP
+logistic_regression_seed123,Logistic regression,123.0,189,0,1,0.2502209026206138,FP
+logistic_regression_seed123,Logistic regression,123.0,195,0,1,0.9994550419570531,FP
+logistic_regression_seed123,Logistic regression,123.0,199,0,1,0.5484639068983307,FP
+logistic_regression_seed123,Logistic regression,123.0,208,0,1,0.299211950760064,FP
+logistic_regression_seed123,Logistic regression,123.0,210,0,1,0.1520708261305777,FP
+logistic_regression_seed123,Logistic regression,123.0,221,0,1,0.4565129376683239,FP
+logistic_regression_seed123,Logistic regression,123.0,222,0,1,0.157501714013696,FP
+logistic_regression_seed123,Logistic regression,123.0,226,0,1,0.1055117789441157,FP
+logistic_regression_seed123,Logistic regression,123.0,229,0,1,0.931131242165464,FP
+logistic_regression_seed123,Logistic regression,123.0,231,0,1,0.963999354826409,FP
+logistic_regression_seed123,Logistic regression,123.0,232,0,1,0.9391569339449952,FP
+logistic_regression_seed123,Logistic regression,123.0,237,0,1,0.0986759902251124,FP
+logistic_regression_seed123,Logistic regression,123.0,239,0,1,0.7803362755101928,FP
+logistic_regression_seed123,Logistic regression,123.0,243,0,1,0.3112639545312056,FP
+logistic_regression_seed123,Logistic regression,123.0,255,0,1,0.2681093539159007,FP
+logistic_regression_seed123,Logistic regression,123.0,258,0,1,0.1865232186920161,FP
+logistic_regression_seed123,Logistic regression,123.0,259,0,1,0.1821436462927665,FP
+logistic_regression_seed123,Logistic regression,123.0,267,0,1,0.4046167753049573,FP
+logistic_regression_seed123,Logistic regression,123.0,273,0,1,0.3031037198970506,FP
+logistic_regression_seed123,Logistic regression,123.0,278,0,1,0.1642142946157245,FP
+logistic_regression_seed123,Logistic regression,123.0,280,0,1,0.2095398932928446,FP
+logistic_regression_seed123,Logistic regression,123.0,282,0,1,0.165904942299208,FP
+logistic_regression_seed123,Logistic regression,123.0,285,0,1,0.2001948524708584,FP
+logistic_regression_seed123,Logistic regression,123.0,290,0,1,0.118813321200479,FP
+logistic_regression_seed123,Logistic regression,123.0,293,0,1,0.5307567410650842,FP
+logistic_regression_seed123,Logistic regression,123.0,307,0,1,0.9462920009406314,FP
+logistic_regression_seed123,Logistic regression,123.0,309,0,1,0.8553412435217649,FP
+logistic_regression_seed123,Logistic regression,123.0,312,0,1,0.138534795079625,FP
+logistic_regression_seed123,Logistic regression,123.0,313,0,1,0.8943277842629211,FP
+logistic_regression_seed123,Logistic regression,123.0,317,0,1,0.3103422028409779,FP
+logistic_regression_seed123,Logistic regression,123.0,332,0,1,0.9664080674942744,FP
+logistic_regression_seed123,Logistic regression,123.0,338,0,1,0.4704705673880054,FP
+logistic_regression_seed123,Logistic regression,123.0,339,0,1,0.9133358019965898,FP
+logistic_regression_seed123,Logistic regression,123.0,349,0,1,0.1260685511550209,FP
+logistic_regression_seed123,Logistic regression,123.0,350,0,1,0.110762549904637,FP
+logistic_regression_seed123,Logistic regression,123.0,356,0,1,0.9054301911740088,FP
+logistic_regression_seed123,Logistic regression,123.0,368,0,1,0.3415528512299773,FP
+logistic_regression_seed123,Logistic regression,123.0,370,0,1,0.999700315532864,FP
+logistic_regression_seed123,Logistic regression,123.0,377,0,1,0.6955117397274547,FP
+logistic_regression_seed123,Logistic regression,123.0,378,0,1,0.96439781535351,FP
+logistic_regression_seed123,Logistic regression,123.0,380,0,1,0.9984082921581204,FP
+logistic_regression_seed123,Logistic regression,123.0,386,0,1,0.5344196937767928,FP
+logistic_regression_seed123,Logistic regression,123.0,390,0,1,0.1378227319778135,FP
+logistic_regression_seed123,Logistic regression,123.0,391,0,1,0.1293793198887748,FP
+logistic_regression_seed123,Logistic regression,123.0,394,0,1,0.9928935784139228,FP
+logistic_regression_seed123,Logistic regression,123.0,398,0,1,0.3950944201476988,FP
+logistic_regression_seed123,Logistic regression,123.0,411,0,1,0.705646349587187,FP
+logistic_regression_seed123,Logistic regression,123.0,423,0,1,0.9779177233045756,FP
+logistic_regression_seed123,Logistic regression,123.0,428,0,1,0.5441877313387232,FP
+logistic_regression_seed123,Logistic regression,123.0,441,0,1,0.0937272523836917,FP
+logistic_regression_seed123,Logistic regression,123.0,446,0,1,0.3068976364024697,FP
+logistic_regression_seed123,Logistic regression,123.0,448,0,1,0.1895411001669394,FP
+logistic_regression_seed123,Logistic regression,123.0,456,0,1,0.6118321163722377,FP
+logistic_regression_seed123,Logistic regression,123.0,457,0,1,0.5478660744155651,FP
+logistic_regression_seed123,Logistic regression,123.0,463,0,1,0.0961001178119133,FP
+logistic_regression_seed123,Logistic regression,123.0,469,0,1,0.7254669326532411,FP
+logistic_regression_seed123,Logistic regression,123.0,470,0,1,0.5161567629088275,FP
+logistic_regression_seed123,Logistic regression,123.0,471,0,1,0.8755900224789042,FP
+logistic_regression_seed123,Logistic regression,123.0,473,0,1,0.4247822277650701,FP
+logistic_regression_seed123,Logistic regression,123.0,476,0,1,0.993788769942154,FP
+logistic_regression_seed123,Logistic regression,123.0,485,0,1,0.8042781792327399,FP
+logistic_regression_seed123,Logistic regression,123.0,492,0,1,0.9159567633885596,FP
+logistic_regression_seed123,Logistic regression,123.0,501,0,1,0.1913891021327977,FP
+logistic_regression_seed123,Logistic regression,123.0,502,0,1,0.1356328231077037,FP
+logistic_regression_seed123,Logistic regression,123.0,505,0,1,0.9991420348484038,FP
+logistic_regression_seed123,Logistic regression,123.0,510,0,1,0.9985778617180384,FP
+logistic_regression_seed123,Logistic regression,123.0,514,0,1,0.2416710472402675,FP
+logistic_regression_seed123,Logistic regression,123.0,523,0,1,0.1180528050097457,FP
+logistic_regression_seed123,Logistic regression,123.0,529,0,1,0.4072659342695254,FP
+logistic_regression_seed123,Logistic regression,123.0,531,0,1,0.6807533448912596,FP
+logistic_regression_seed123,Logistic regression,123.0,535,0,1,0.7876707108647053,FP
+logistic_regression_seed123,Logistic regression,123.0,542,0,1,0.954334966623745,FP
+logistic_regression_seed123,Logistic regression,123.0,548,0,1,0.9323331885951182,FP
+logistic_regression_seed123,Logistic regression,123.0,552,0,1,0.7102315665188247,FP
+logistic_regression_seed123,Logistic regression,123.0,553,0,1,0.2621885204350694,FP
+logistic_regression_seed123,Logistic regression,123.0,565,0,1,0.2371231281610521,FP
+logistic_regression_seed123,Logistic regression,123.0,570,0,1,0.5779859840031517,FP
+logistic_regression_seed123,Logistic regression,123.0,572,0,1,0.5890103793432058,FP
+logistic_regression_seed123,Logistic regression,123.0,575,0,1,0.1189757655471297,FP
+logistic_regression_seed123,Logistic regression,123.0,577,0,1,0.9491763683761236,FP
+logistic_regression_seed123,Logistic regression,123.0,578,0,1,0.6308466454526115,FP
+logistic_regression_seed123,Logistic regression,123.0,584,0,1,0.1414748843574331,FP
+logistic_regression_seed123,Logistic regression,123.0,593,0,1,0.2825380849596879,FP
+logistic_regression_seed123,Logistic regression,123.0,595,0,1,0.9408061364428684,FP
+logistic_regression_seed123,Logistic regression,123.0,606,0,1,0.131985825487665,FP
+logistic_regression_seed123,Logistic regression,123.0,607,0,1,0.9999259022991052,FP
+logistic_regression_seed123,Logistic regression,123.0,611,0,1,0.7877394224452609,FP
+logistic_regression_seed123,Logistic regression,123.0,619,0,1,0.0965134353172345,FP
+logistic_regression_seed123,Logistic regression,123.0,620,0,1,0.2523801399667909,FP
+logistic_regression_seed123,Logistic regression,123.0,622,0,1,0.8790883436928253,FP
+logistic_regression_seed123,Logistic regression,123.0,623,0,1,0.1332376969914054,FP
+logistic_regression_seed2026,Logistic regression,2026.0,1,0,1,0.9987650542886104,FP
+logistic_regression_seed2026,Logistic regression,2026.0,9,0,1,0.9939891320599448,FP
+logistic_regression_seed2026,Logistic regression,2026.0,28,0,1,0.6777895933387892,FP
+logistic_regression_seed2026,Logistic regression,2026.0,30,0,1,0.8513008368673866,FP
+logistic_regression_seed2026,Logistic regression,2026.0,38,0,1,0.1422634636041726,FP
+logistic_regression_seed2026,Logistic regression,2026.0,39,0,1,0.6276776906875617,FP
+logistic_regression_seed2026,Logistic regression,2026.0,43,0,1,0.2035064114675845,FP
+logistic_regression_seed2026,Logistic regression,2026.0,44,0,1,0.9809330673488472,FP
+logistic_regression_seed2026,Logistic regression,2026.0,57,0,1,0.1562974119105553,FP
+logistic_regression_seed2026,Logistic regression,2026.0,58,0,1,0.3914057230773933,FP
+logistic_regression_seed2026,Logistic regression,2026.0,61,0,1,0.7642760860448752,FP
+logistic_regression_seed2026,Logistic regression,2026.0,67,0,1,0.9780382743583584,FP
+logistic_regression_seed2026,Logistic regression,2026.0,68,0,1,0.2282250404180498,FP
+logistic_regression_seed2026,Logistic regression,2026.0,71,0,1,0.9998424884233664,FP
+logistic_regression_seed2026,Logistic regression,2026.0,72,0,1,0.3792665256333946,FP
+logistic_regression_seed2026,Logistic regression,2026.0,77,0,1,0.1433077351442461,FP
+logistic_regression_seed2026,Logistic regression,2026.0,78,0,1,0.7257298170769487,FP
+logistic_regression_seed2026,Logistic regression,2026.0,83,0,1,0.988052818944196,FP
+logistic_regression_seed2026,Logistic regression,2026.0,85,0,1,0.1940795083320927,FP
+logistic_regression_seed2026,Logistic regression,2026.0,91,0,1,0.9938520982359808,FP
+logistic_regression_seed2026,Logistic regression,2026.0,103,0,1,0.9985924670426124,FP
+logistic_regression_seed2026,Logistic regression,2026.0,106,0,1,0.1328541887741421,FP
+logistic_regression_seed2026,Logistic regression,2026.0,107,0,1,0.997773813143996,FP
+logistic_regression_seed2026,Logistic regression,2026.0,109,0,1,0.3981607339877994,FP
+logistic_regression_seed2026,Logistic regression,2026.0,118,0,1,0.0885653858352663,FP
+logistic_regression_seed2026,Logistic regression,2026.0,123,0,1,0.842063928006073,FP
+logistic_regression_seed2026,Logistic regression,2026.0,125,0,1,0.9763991007860116,FP
+logistic_regression_seed2026,Logistic regression,2026.0,126,0,1,0.7100520161992365,FP
+logistic_regression_seed2026,Logistic regression,2026.0,128,0,1,0.2289731204460391,FP
+logistic_regression_seed2026,Logistic regression,2026.0,131,0,1,0.615827711225869,FP
+logistic_regression_seed2026,Logistic regression,2026.0,133,0,1,0.7235174142563281,FP
+logistic_regression_seed2026,Logistic regression,2026.0,139,0,1,0.5157506490457476,FP
+logistic_regression_seed2026,Logistic regression,2026.0,142,0,1,0.1603748021791659,FP
+logistic_regression_seed2026,Logistic regression,2026.0,144,0,1,0.6222960839118246,FP
+logistic_regression_seed2026,Logistic regression,2026.0,146,0,1,0.3921301339584566,FP
+logistic_regression_seed2026,Logistic regression,2026.0,147,0,1,0.8922875516998583,FP
+logistic_regression_seed2026,Logistic regression,2026.0,150,0,1,0.913747973908392,FP
+logistic_regression_seed2026,Logistic regression,2026.0,161,0,1,0.6917041725260779,FP
+logistic_regression_seed2026,Logistic regression,2026.0,165,0,1,0.9999999999995646,FP
+logistic_regression_seed2026,Logistic regression,2026.0,166,0,1,0.1362299750272343,FP
+logistic_regression_seed2026,Logistic regression,2026.0,174,0,1,0.136638496729351,FP
+logistic_regression_seed2026,Logistic regression,2026.0,177,0,1,0.2529677546973026,FP
+logistic_regression_seed2026,Logistic regression,2026.0,179,0,1,0.805176266157176,FP
+logistic_regression_seed2026,Logistic regression,2026.0,185,0,1,0.8935519055216193,FP
+logistic_regression_seed2026,Logistic regression,2026.0,187,0,1,0.2341151394816462,FP
+logistic_regression_seed2026,Logistic regression,2026.0,189,0,1,0.2502209026206138,FP
+logistic_regression_seed2026,Logistic regression,2026.0,195,0,1,0.9994550419570531,FP
+logistic_regression_seed2026,Logistic regression,2026.0,199,0,1,0.5484639068983307,FP
+logistic_regression_seed2026,Logistic regression,2026.0,208,0,1,0.299211950760064,FP
+logistic_regression_seed2026,Logistic regression,2026.0,210,0,1,0.1520708261305777,FP
+logistic_regression_seed2026,Logistic regression,2026.0,221,0,1,0.4565129376683239,FP
+logistic_regression_seed2026,Logistic regression,2026.0,222,0,1,0.157501714013696,FP
+logistic_regression_seed2026,Logistic regression,2026.0,226,0,1,0.1055117789441157,FP
+logistic_regression_seed2026,Logistic regression,2026.0,229,0,1,0.931131242165464,FP
+logistic_regression_seed2026,Logistic regression,2026.0,231,0,1,0.963999354826409,FP
+logistic_regression_seed2026,Logistic regression,2026.0,232,0,1,0.9391569339449952,FP
+logistic_regression_seed2026,Logistic regression,2026.0,237,0,1,0.0986759902251124,FP
+logistic_regression_seed2026,Logistic regression,2026.0,239,0,1,0.7803362755101928,FP
+logistic_regression_seed2026,Logistic regression,2026.0,243,0,1,0.3112639545312056,FP
+logistic_regression_seed2026,Logistic regression,2026.0,255,0,1,0.2681093539159007,FP
+logistic_regression_seed2026,Logistic regression,2026.0,258,0,1,0.1865232186920161,FP
+logistic_regression_seed2026,Logistic regression,2026.0,259,0,1,0.1821436462927665,FP
+logistic_regression_seed2026,Logistic regression,2026.0,267,0,1,0.4046167753049573,FP
+logistic_regression_seed2026,Logistic regression,2026.0,273,0,1,0.3031037198970506,FP
+logistic_regression_seed2026,Logistic regression,2026.0,278,0,1,0.1642142946157245,FP
+logistic_regression_seed2026,Logistic regression,2026.0,280,0,1,0.2095398932928446,FP
+logistic_regression_seed2026,Logistic regression,2026.0,282,0,1,0.165904942299208,FP
+logistic_regression_seed2026,Logistic regression,2026.0,285,0,1,0.2001948524708584,FP
+logistic_regression_seed2026,Logistic regression,2026.0,290,0,1,0.118813321200479,FP
+logistic_regression_seed2026,Logistic regression,2026.0,293,0,1,0.5307567410650842,FP
+logistic_regression_seed2026,Logistic regression,2026.0,307,0,1,0.9462920009406314,FP
+logistic_regression_seed2026,Logistic regression,2026.0,309,0,1,0.8553412435217649,FP
+logistic_regression_seed2026,Logistic regression,2026.0,312,0,1,0.138534795079625,FP
+logistic_regression_seed2026,Logistic regression,2026.0,313,0,1,0.8943277842629211,FP
+logistic_regression_seed2026,Logistic regression,2026.0,317,0,1,0.3103422028409779,FP
+logistic_regression_seed2026,Logistic regression,2026.0,332,0,1,0.9664080674942744,FP
+logistic_regression_seed2026,Logistic regression,2026.0,338,0,1,0.4704705673880054,FP
+logistic_regression_seed2026,Logistic regression,2026.0,339,0,1,0.9133358019965898,FP
+logistic_regression_seed2026,Logistic regression,2026.0,349,0,1,0.1260685511550209,FP
+logistic_regression_seed2026,Logistic regression,2026.0,350,0,1,0.110762549904637,FP
+logistic_regression_seed2026,Logistic regression,2026.0,356,0,1,0.9054301911740088,FP
+logistic_regression_seed2026,Logistic regression,2026.0,368,0,1,0.3415528512299773,FP
+logistic_regression_seed2026,Logistic regression,2026.0,370,0,1,0.999700315532864,FP
+logistic_regression_seed2026,Logistic regression,2026.0,377,0,1,0.6955117397274547,FP
+logistic_regression_seed2026,Logistic regression,2026.0,378,0,1,0.96439781535351,FP
+logistic_regression_seed2026,Logistic regression,2026.0,380,0,1,0.9984082921581204,FP
+logistic_regression_seed2026,Logistic regression,2026.0,386,0,1,0.5344196937767928,FP
+logistic_regression_seed2026,Logistic regression,2026.0,390,0,1,0.1378227319778135,FP
+logistic_regression_seed2026,Logistic regression,2026.0,391,0,1,0.1293793198887748,FP
+logistic_regression_seed2026,Logistic regression,2026.0,394,0,1,0.9928935784139228,FP
+logistic_regression_seed2026,Logistic regression,2026.0,398,0,1,0.3950944201476988,FP
+logistic_regression_seed2026,Logistic regression,2026.0,411,0,1,0.705646349587187,FP
+logistic_regression_seed2026,Logistic regression,2026.0,423,0,1,0.9779177233045756,FP
+logistic_regression_seed2026,Logistic regression,2026.0,428,0,1,0.5441877313387232,FP
+logistic_regression_seed2026,Logistic regression,2026.0,441,0,1,0.0937272523836917,FP
+logistic_regression_seed2026,Logistic regression,2026.0,446,0,1,0.3068976364024697,FP
+logistic_regression_seed2026,Logistic regression,2026.0,448,0,1,0.1895411001669394,FP
+logistic_regression_seed2026,Logistic regression,2026.0,456,0,1,0.6118321163722377,FP
+logistic_regression_seed2026,Logistic regression,2026.0,457,0,1,0.5478660744155651,FP
+logistic_regression_seed2026,Logistic regression,2026.0,463,0,1,0.0961001178119133,FP
+logistic_regression_seed2026,Logistic regression,2026.0,469,0,1,0.7254669326532411,FP
+logistic_regression_seed2026,Logistic regression,2026.0,470,0,1,0.5161567629088275,FP
+logistic_regression_seed2026,Logistic regression,2026.0,471,0,1,0.8755900224789042,FP
+logistic_regression_seed2026,Logistic regression,2026.0,473,0,1,0.4247822277650701,FP
+logistic_regression_seed2026,Logistic regression,2026.0,476,0,1,0.993788769942154,FP
+logistic_regression_seed2026,Logistic regression,2026.0,485,0,1,0.8042781792327399,FP
+logistic_regression_seed2026,Logistic regression,2026.0,492,0,1,0.9159567633885596,FP
+logistic_regression_seed2026,Logistic regression,2026.0,501,0,1,0.1913891021327977,FP
+logistic_regression_seed2026,Logistic regression,2026.0,502,0,1,0.1356328231077037,FP
+logistic_regression_seed2026,Logistic regression,2026.0,505,0,1,0.9991420348484038,FP
+logistic_regression_seed2026,Logistic regression,2026.0,510,0,1,0.9985778617180384,FP
+logistic_regression_seed2026,Logistic regression,2026.0,514,0,1,0.2416710472402675,FP
+logistic_regression_seed2026,Logistic regression,2026.0,523,0,1,0.1180528050097457,FP
+logistic_regression_seed2026,Logistic regression,2026.0,529,0,1,0.4072659342695254,FP
+logistic_regression_seed2026,Logistic regression,2026.0,531,0,1,0.6807533448912596,FP
+logistic_regression_seed2026,Logistic regression,2026.0,535,0,1,0.7876707108647053,FP
+logistic_regression_seed2026,Logistic regression,2026.0,542,0,1,0.954334966623745,FP
+logistic_regression_seed2026,Logistic regression,2026.0,548,0,1,0.9323331885951182,FP
+logistic_regression_seed2026,Logistic regression,2026.0,552,0,1,0.7102315665188247,FP
+logistic_regression_seed2026,Logistic regression,2026.0,553,0,1,0.2621885204350694,FP
+logistic_regression_seed2026,Logistic regression,2026.0,565,0,1,0.2371231281610521,FP
+logistic_regression_seed2026,Logistic regression,2026.0,570,0,1,0.5779859840031517,FP
+logistic_regression_seed2026,Logistic regression,2026.0,572,0,1,0.5890103793432058,FP
+logistic_regression_seed2026,Logistic regression,2026.0,575,0,1,0.1189757655471297,FP
+logistic_regression_seed2026,Logistic regression,2026.0,577,0,1,0.9491763683761236,FP
+logistic_regression_seed2026,Logistic regression,2026.0,578,0,1,0.6308466454526115,FP
+logistic_regression_seed2026,Logistic regression,2026.0,584,0,1,0.1414748843574331,FP
+logistic_regression_seed2026,Logistic regression,2026.0,593,0,1,0.2825380849596879,FP
+logistic_regression_seed2026,Logistic regression,2026.0,595,0,1,0.9408061364428684,FP
+logistic_regression_seed2026,Logistic regression,2026.0,606,0,1,0.131985825487665,FP
+logistic_regression_seed2026,Logistic regression,2026.0,607,0,1,0.9999259022991052,FP
+logistic_regression_seed2026,Logistic regression,2026.0,611,0,1,0.7877394224452609,FP
+logistic_regression_seed2026,Logistic regression,2026.0,619,0,1,0.0965134353172345,FP
+logistic_regression_seed2026,Logistic regression,2026.0,620,0,1,0.2523801399667909,FP
+logistic_regression_seed2026,Logistic regression,2026.0,622,0,1,0.8790883436928253,FP
+logistic_regression_seed2026,Logistic regression,2026.0,623,0,1,0.1332376969914054,FP
+logistic_regression_seed42,Logistic regression,42.0,1,0,1,0.9987650542886104,FP
+logistic_regression_seed42,Logistic regression,42.0,9,0,1,0.9939891320599448,FP
+logistic_regression_seed42,Logistic regression,42.0,28,0,1,0.6777895933387892,FP
+logistic_regression_seed42,Logistic regression,42.0,30,0,1,0.8513008368673866,FP
+logistic_regression_seed42,Logistic regression,42.0,38,0,1,0.1422634636041726,FP
+logistic_regression_seed42,Logistic regression,42.0,39,0,1,0.6276776906875617,FP
+logistic_regression_seed42,Logistic regression,42.0,43,0,1,0.2035064114675845,FP
+logistic_regression_seed42,Logistic regression,42.0,44,0,1,0.9809330673488472,FP
+logistic_regression_seed42,Logistic regression,42.0,57,0,1,0.1562974119105553,FP
+logistic_regression_seed42,Logistic regression,42.0,58,0,1,0.3914057230773933,FP
+logistic_regression_seed42,Logistic regression,42.0,61,0,1,0.7642760860448752,FP
+logistic_regression_seed42,Logistic regression,42.0,67,0,1,0.9780382743583584,FP
+logistic_regression_seed42,Logistic regression,42.0,68,0,1,0.2282250404180498,FP
+logistic_regression_seed42,Logistic regression,42.0,71,0,1,0.9998424884233664,FP
+logistic_regression_seed42,Logistic regression,42.0,72,0,1,0.3792665256333946,FP
+logistic_regression_seed42,Logistic regression,42.0,77,0,1,0.1433077351442461,FP
+logistic_regression_seed42,Logistic regression,42.0,78,0,1,0.7257298170769487,FP
+logistic_regression_seed42,Logistic regression,42.0,83,0,1,0.988052818944196,FP
+logistic_regression_seed42,Logistic regression,42.0,85,0,1,0.1940795083320927,FP
+logistic_regression_seed42,Logistic regression,42.0,91,0,1,0.9938520982359808,FP
+logistic_regression_seed42,Logistic regression,42.0,103,0,1,0.9985924670426124,FP
+logistic_regression_seed42,Logistic regression,42.0,106,0,1,0.1328541887741421,FP
+logistic_regression_seed42,Logistic regression,42.0,107,0,1,0.997773813143996,FP
+logistic_regression_seed42,Logistic regression,42.0,109,0,1,0.3981607339877994,FP
+logistic_regression_seed42,Logistic regression,42.0,118,0,1,0.0885653858352663,FP
+logistic_regression_seed42,Logistic regression,42.0,123,0,1,0.842063928006073,FP
+logistic_regression_seed42,Logistic regression,42.0,125,0,1,0.9763991007860116,FP
+logistic_regression_seed42,Logistic regression,42.0,126,0,1,0.7100520161992365,FP
+logistic_regression_seed42,Logistic regression,42.0,128,0,1,0.2289731204460391,FP
+logistic_regression_seed42,Logistic regression,42.0,131,0,1,0.615827711225869,FP
+logistic_regression_seed42,Logistic regression,42.0,133,0,1,0.7235174142563281,FP
+logistic_regression_seed42,Logistic regression,42.0,139,0,1,0.5157506490457476,FP
+logistic_regression_seed42,Logistic regression,42.0,142,0,1,0.1603748021791659,FP
+logistic_regression_seed42,Logistic regression,42.0,144,0,1,0.6222960839118246,FP
+logistic_regression_seed42,Logistic regression,42.0,146,0,1,0.3921301339584566,FP
+logistic_regression_seed42,Logistic regression,42.0,147,0,1,0.8922875516998583,FP
+logistic_regression_seed42,Logistic regression,42.0,150,0,1,0.913747973908392,FP
+logistic_regression_seed42,Logistic regression,42.0,161,0,1,0.6917041725260779,FP
+logistic_regression_seed42,Logistic regression,42.0,165,0,1,0.9999999999995646,FP
+logistic_regression_seed42,Logistic regression,42.0,166,0,1,0.1362299750272343,FP
+logistic_regression_seed42,Logistic regression,42.0,174,0,1,0.136638496729351,FP
+logistic_regression_seed42,Logistic regression,42.0,177,0,1,0.2529677546973026,FP
+logistic_regression_seed42,Logistic regression,42.0,179,0,1,0.805176266157176,FP
+logistic_regression_seed42,Logistic regression,42.0,185,0,1,0.8935519055216193,FP
+logistic_regression_seed42,Logistic regression,42.0,187,0,1,0.2341151394816462,FP
+logistic_regression_seed42,Logistic regression,42.0,189,0,1,0.2502209026206138,FP
+logistic_regression_seed42,Logistic regression,42.0,195,0,1,0.9994550419570531,FP
+logistic_regression_seed42,Logistic regression,42.0,199,0,1,0.5484639068983307,FP
+logistic_regression_seed42,Logistic regression,42.0,208,0,1,0.299211950760064,FP
+logistic_regression_seed42,Logistic regression,42.0,210,0,1,0.1520708261305777,FP
+logistic_regression_seed42,Logistic regression,42.0,221,0,1,0.4565129376683239,FP
+logistic_regression_seed42,Logistic regression,42.0,222,0,1,0.157501714013696,FP
+logistic_regression_seed42,Logistic regression,42.0,226,0,1,0.1055117789441157,FP
+logistic_regression_seed42,Logistic regression,42.0,229,0,1,0.931131242165464,FP
+logistic_regression_seed42,Logistic regression,42.0,231,0,1,0.963999354826409,FP
+logistic_regression_seed42,Logistic regression,42.0,232,0,1,0.9391569339449952,FP
+logistic_regression_seed42,Logistic regression,42.0,237,0,1,0.0986759902251124,FP
+logistic_regression_seed42,Logistic regression,42.0,239,0,1,0.7803362755101928,FP
+logistic_regression_seed42,Logistic regression,42.0,243,0,1,0.3112639545312056,FP
+logistic_regression_seed42,Logistic regression,42.0,255,0,1,0.2681093539159007,FP
+logistic_regression_seed42,Logistic regression,42.0,258,0,1,0.1865232186920161,FP
+logistic_regression_seed42,Logistic regression,42.0,259,0,1,0.1821436462927665,FP
+logistic_regression_seed42,Logistic regression,42.0,267,0,1,0.4046167753049573,FP
+logistic_regression_seed42,Logistic regression,42.0,273,0,1,0.3031037198970506,FP
+logistic_regression_seed42,Logistic regression,42.0,278,0,1,0.1642142946157245,FP
+logistic_regression_seed42,Logistic regression,42.0,280,0,1,0.2095398932928446,FP
+logistic_regression_seed42,Logistic regression,42.0,282,0,1,0.165904942299208,FP
+logistic_regression_seed42,Logistic regression,42.0,285,0,1,0.2001948524708584,FP
+logistic_regression_seed42,Logistic regression,42.0,290,0,1,0.118813321200479,FP
+logistic_regression_seed42,Logistic regression,42.0,293,0,1,0.5307567410650842,FP
+logistic_regression_seed42,Logistic regression,42.0,307,0,1,0.9462920009406314,FP
+logistic_regression_seed42,Logistic regression,42.0,309,0,1,0.8553412435217649,FP
+logistic_regression_seed42,Logistic regression,42.0,312,0,1,0.138534795079625,FP
+logistic_regression_seed42,Logistic regression,42.0,313,0,1,0.8943277842629211,FP
+logistic_regression_seed42,Logistic regression,42.0,317,0,1,0.3103422028409779,FP
+logistic_regression_seed42,Logistic regression,42.0,332,0,1,0.9664080674942744,FP
+logistic_regression_seed42,Logistic regression,42.0,338,0,1,0.4704705673880054,FP
+logistic_regression_seed42,Logistic regression,42.0,339,0,1,0.9133358019965898,FP
+logistic_regression_seed42,Logistic regression,42.0,349,0,1,0.1260685511550209,FP
+logistic_regression_seed42,Logistic regression,42.0,350,0,1,0.110762549904637,FP
+logistic_regression_seed42,Logistic regression,42.0,356,0,1,0.9054301911740088,FP
+logistic_regression_seed42,Logistic regression,42.0,368,0,1,0.3415528512299773,FP
+logistic_regression_seed42,Logistic regression,42.0,370,0,1,0.999700315532864,FP
+logistic_regression_seed42,Logistic regression,42.0,377,0,1,0.6955117397274547,FP
+logistic_regression_seed42,Logistic regression,42.0,378,0,1,0.96439781535351,FP
+logistic_regression_seed42,Logistic regression,42.0,380,0,1,0.9984082921581204,FP
+logistic_regression_seed42,Logistic regression,42.0,386,0,1,0.5344196937767928,FP
+logistic_regression_seed42,Logistic regression,42.0,390,0,1,0.1378227319778135,FP
+logistic_regression_seed42,Logistic regression,42.0,391,0,1,0.1293793198887748,FP
+logistic_regression_seed42,Logistic regression,42.0,394,0,1,0.9928935784139228,FP
+logistic_regression_seed42,Logistic regression,42.0,398,0,1,0.3950944201476988,FP
+logistic_regression_seed42,Logistic regression,42.0,411,0,1,0.705646349587187,FP
+logistic_regression_seed42,Logistic regression,42.0,423,0,1,0.9779177233045756,FP
+logistic_regression_seed42,Logistic regression,42.0,428,0,1,0.5441877313387232,FP
+logistic_regression_seed42,Logistic regression,42.0,441,0,1,0.0937272523836917,FP
+logistic_regression_seed42,Logistic regression,42.0,446,0,1,0.3068976364024697,FP
+logistic_regression_seed42,Logistic regression,42.0,448,0,1,0.1895411001669394,FP
+logistic_regression_seed42,Logistic regression,42.0,456,0,1,0.6118321163722377,FP
+logistic_regression_seed42,Logistic regression,42.0,457,0,1,0.5478660744155651,FP
+logistic_regression_seed42,Logistic regression,42.0,463,0,1,0.0961001178119133,FP
+logistic_regression_seed42,Logistic regression,42.0,469,0,1,0.7254669326532411,FP
+logistic_regression_seed42,Logistic regression,42.0,470,0,1,0.5161567629088275,FP
+logistic_regression_seed42,Logistic regression,42.0,471,0,1,0.8755900224789042,FP
+logistic_regression_seed42,Logistic regression,42.0,473,0,1,0.4247822277650701,FP
+logistic_regression_seed42,Logistic regression,42.0,476,0,1,0.993788769942154,FP
+logistic_regression_seed42,Logistic regression,42.0,485,0,1,0.8042781792327399,FP
+logistic_regression_seed42,Logistic regression,42.0,492,0,1,0.9159567633885596,FP
+logistic_regression_seed42,Logistic regression,42.0,501,0,1,0.1913891021327977,FP
+logistic_regression_seed42,Logistic regression,42.0,502,0,1,0.1356328231077037,FP
+logistic_regression_seed42,Logistic regression,42.0,505,0,1,0.9991420348484038,FP
+logistic_regression_seed42,Logistic regression,42.0,510,0,1,0.9985778617180384,FP
+logistic_regression_seed42,Logistic regression,42.0,514,0,1,0.2416710472402675,FP
+logistic_regression_seed42,Logistic regression,42.0,523,0,1,0.1180528050097457,FP
+logistic_regression_seed42,Logistic regression,42.0,529,0,1,0.4072659342695254,FP
+logistic_regression_seed42,Logistic regression,42.0,531,0,1,0.6807533448912596,FP
+logistic_regression_seed42,Logistic regression,42.0,535,0,1,0.7876707108647053,FP
+logistic_regression_seed42,Logistic regression,42.0,542,0,1,0.954334966623745,FP
+logistic_regression_seed42,Logistic regression,42.0,548,0,1,0.9323331885951182,FP
+logistic_regression_seed42,Logistic regression,42.0,552,0,1,0.7102315665188247,FP
+logistic_regression_seed42,Logistic regression,42.0,553,0,1,0.2621885204350694,FP
+logistic_regression_seed42,Logistic regression,42.0,565,0,1,0.2371231281610521,FP
+logistic_regression_seed42,Logistic regression,42.0,570,0,1,0.5779859840031517,FP
+logistic_regression_seed42,Logistic regression,42.0,572,0,1,0.5890103793432058,FP
+logistic_regression_seed42,Logistic regression,42.0,575,0,1,0.1189757655471297,FP
+logistic_regression_seed42,Logistic regression,42.0,577,0,1,0.9491763683761236,FP
+logistic_regression_seed42,Logistic regression,42.0,578,0,1,0.6308466454526115,FP
+logistic_regression_seed42,Logistic regression,42.0,584,0,1,0.1414748843574331,FP
+logistic_regression_seed42,Logistic regression,42.0,593,0,1,0.2825380849596879,FP
+logistic_regression_seed42,Logistic regression,42.0,595,0,1,0.9408061364428684,FP
+logistic_regression_seed42,Logistic regression,42.0,606,0,1,0.131985825487665,FP
+logistic_regression_seed42,Logistic regression,42.0,607,0,1,0.9999259022991052,FP
+logistic_regression_seed42,Logistic regression,42.0,611,0,1,0.7877394224452609,FP
+logistic_regression_seed42,Logistic regression,42.0,619,0,1,0.0965134353172345,FP
+logistic_regression_seed42,Logistic regression,42.0,620,0,1,0.2523801399667909,FP
+logistic_regression_seed42,Logistic regression,42.0,622,0,1,0.8790883436928253,FP
+logistic_regression_seed42,Logistic regression,42.0,623,0,1,0.1332376969914054,FP
+majorityclass_baseline,Majority-class baseline,,1,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,3,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,9,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,19,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,20,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,25,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,27,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,28,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,30,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,36,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,38,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,39,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,41,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,42,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,43,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,44,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,46,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,50,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,52,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,54,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,55,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,57,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,58,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,60,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,61,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,62,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,66,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,67,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,68,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,69,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,71,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,72,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,77,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,78,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,83,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,84,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,85,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,86,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,89,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,91,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,93,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,97,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,98,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,103,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,106,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,107,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,109,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,112,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,114,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,118,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,119,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,123,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,125,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,126,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,128,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,131,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,133,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,136,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,139,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,142,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,143,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,144,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,145,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,146,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,147,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,150,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,152,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,160,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,161,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,164,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,165,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,166,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,174,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,177,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,179,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,185,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,186,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,187,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,189,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,191,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,194,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,195,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,199,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,208,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,210,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,217,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,220,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,221,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,222,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,224,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,226,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,229,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,231,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,232,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,234,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,236,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,237,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,239,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,240,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,243,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,251,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,255,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,258,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,259,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,264,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,266,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,267,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,273,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,278,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,280,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,281,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,282,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,285,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,290,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,292,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,293,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,297,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,307,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,309,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,310,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,312,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,313,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,317,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,319,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,323,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,330,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,332,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,338,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,339,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,345,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,349,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,350,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,353,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,354,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,356,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,357,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,365,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,367,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,368,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,370,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,372,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,375,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,376,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,377,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,378,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,380,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,382,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,384,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,385,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,386,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,390,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,391,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,392,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,394,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,396,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,398,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,408,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,410,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,411,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,412,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,414,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,423,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,428,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,429,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,430,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,433,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,441,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,444,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,446,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,448,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,450,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,456,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,457,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,460,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,463,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,469,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,470,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,471,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,472,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,473,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,475,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,476,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,481,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,482,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,483,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,484,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,485,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,487,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,492,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,496,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,501,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,502,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,505,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,508,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,510,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,511,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,514,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,515,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,519,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,521,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,523,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,527,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,529,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,531,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,535,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,540,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,541,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,542,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,548,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,552,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,553,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,556,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,558,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,560,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,565,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,570,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,572,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,575,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,577,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,578,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,584,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,588,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,593,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,595,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,602,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,606,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,607,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,611,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,614,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,619,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,620,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,621,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,622,0,1,0.7409226826142674,FP
+majorityclass_baseline,Majority-class baseline,,623,0,1,0.7409226826142674,FP
+resnet18_seed123,ResNet-18,123.0,1,0,1,0.99994695,FP
+resnet18_seed123,ResNet-18,123.0,9,0,1,0.99988556,FP
+resnet18_seed123,ResNet-18,123.0,38,0,1,0.07482636,FP
+resnet18_seed123,ResNet-18,123.0,44,0,1,0.95033425,FP
+resnet18_seed123,ResNet-18,123.0,67,0,1,0.99909353,FP
+resnet18_seed123,ResNet-18,123.0,68,0,1,0.09439107,FP
+resnet18_seed123,ResNet-18,123.0,71,0,1,0.96744406,FP
+resnet18_seed123,ResNet-18,123.0,78,0,1,0.118559636,FP
+resnet18_seed123,ResNet-18,123.0,88,1,0,0.019436825,FN
+resnet18_seed123,ResNet-18,123.0,91,0,1,0.76300997,FP
+resnet18_seed123,ResNet-18,123.0,103,0,1,0.99997354,FP
+resnet18_seed123,ResNet-18,123.0,112,0,1,0.05208815,FP
+resnet18_seed123,ResNet-18,123.0,114,0,1,0.027195346,FP
+resnet18_seed123,ResNet-18,123.0,118,0,1,0.03025814,FP
+resnet18_seed123,ResNet-18,123.0,123,0,1,0.04646722,FP
+resnet18_seed123,ResNet-18,123.0,125,0,1,0.96100026,FP
+resnet18_seed123,ResNet-18,123.0,128,0,1,0.1721542,FP
+resnet18_seed123,ResNet-18,123.0,131,0,1,0.55913466,FP
+resnet18_seed123,ResNet-18,123.0,133,0,1,0.9306149,FP
+resnet18_seed123,ResNet-18,123.0,147,0,1,0.40953302,FP
+resnet18_seed123,ResNet-18,123.0,161,0,1,0.79727054,FP
+resnet18_seed123,ResNet-18,123.0,165,0,1,0.6589014,FP
+resnet18_seed123,ResNet-18,123.0,179,0,1,0.110378735,FP
+resnet18_seed123,ResNet-18,123.0,185,0,1,0.3692881,FP
+resnet18_seed123,ResNet-18,123.0,191,0,1,0.14036997,FP
+resnet18_seed123,ResNet-18,123.0,195,0,1,0.9806521,FP
+resnet18_seed123,ResNet-18,123.0,208,0,1,0.026695032,FP
+resnet18_seed123,ResNet-18,123.0,217,0,1,0.9908625,FP
+resnet18_seed123,ResNet-18,123.0,229,0,1,0.07639132,FP
+resnet18_seed123,ResNet-18,123.0,232,0,1,0.8080307,FP
+resnet18_seed123,ResNet-18,123.0,282,0,1,0.025294973,FP
+resnet18_seed123,ResNet-18,123.0,307,0,1,0.99944645,FP
+resnet18_seed123,ResNet-18,123.0,309,0,1,0.25882795,FP
+resnet18_seed123,ResNet-18,123.0,313,0,1,0.046293903,FP
+resnet18_seed123,ResNet-18,123.0,317,0,1,0.06034573,FP
+resnet18_seed123,ResNet-18,123.0,339,0,1,0.17492056,FP
+resnet18_seed123,ResNet-18,123.0,349,0,1,0.85239065,FP
+resnet18_seed123,ResNet-18,123.0,356,0,1,0.4023324,FP
+resnet18_seed123,ResNet-18,123.0,368,0,1,0.06879487,FP
+resnet18_seed123,ResNet-18,123.0,370,0,1,0.99849546,FP
+resnet18_seed123,ResNet-18,123.0,378,0,1,0.94115883,FP
+resnet18_seed123,ResNet-18,123.0,380,0,1,0.99996924,FP
+resnet18_seed123,ResNet-18,123.0,386,0,1,0.76650554,FP
+resnet18_seed123,ResNet-18,123.0,391,0,1,0.036621206,FP
+resnet18_seed123,ResNet-18,123.0,411,0,1,0.071744904,FP
+resnet18_seed123,ResNet-18,123.0,463,0,1,0.060161047,FP
+resnet18_seed123,ResNet-18,123.0,469,0,1,0.44226635,FP
+resnet18_seed123,ResNet-18,123.0,476,0,1,0.7071991,FP
+resnet18_seed123,ResNet-18,123.0,485,0,1,0.060794607,FP
+resnet18_seed123,ResNet-18,123.0,505,0,1,0.8983342,FP
+resnet18_seed123,ResNet-18,123.0,510,0,1,0.9991953,FP
+resnet18_seed123,ResNet-18,123.0,514,0,1,0.369233,FP
+resnet18_seed123,ResNet-18,123.0,535,0,1,0.033505313,FP
+resnet18_seed123,ResNet-18,123.0,542,0,1,0.054336585,FP
+resnet18_seed123,ResNet-18,123.0,548,0,1,0.6099506,FP
+resnet18_seed123,ResNet-18,123.0,552,0,1,0.03411422,FP
+resnet18_seed123,ResNet-18,123.0,572,0,1,0.99461704,FP
+resnet18_seed123,ResNet-18,123.0,577,0,1,0.99807894,FP
+resnet18_seed123,ResNet-18,123.0,593,0,1,0.13342178,FP
+resnet18_seed123,ResNet-18,123.0,607,0,1,0.9998481,FP
+resnet18_seed123,ResNet-18,123.0,611,0,1,0.9999821,FP
+resnet18_seed123,ResNet-18,123.0,620,0,1,0.18711168,FP
+resnet18_seed123,ResNet-18,123.0,621,0,1,0.18855324,FP
+resnet18_seed2026,ResNet-18,2026.0,1,0,1,0.99907637,FP
+resnet18_seed2026,ResNet-18,2026.0,9,0,1,0.99992,FP
+resnet18_seed2026,ResNet-18,2026.0,38,0,1,0.07380059,FP
+resnet18_seed2026,ResNet-18,2026.0,39,0,1,0.069668606,FP
+resnet18_seed2026,ResNet-18,2026.0,44,0,1,0.95917493,FP
+resnet18_seed2026,ResNet-18,2026.0,61,0,1,0.18066573,FP
+resnet18_seed2026,ResNet-18,2026.0,67,0,1,0.9994306,FP
+resnet18_seed2026,ResNet-18,2026.0,68,0,1,0.12770452,FP
+resnet18_seed2026,ResNet-18,2026.0,71,0,1,0.97254723,FP
+resnet18_seed2026,ResNet-18,2026.0,78,0,1,0.6834943,FP
+resnet18_seed2026,ResNet-18,2026.0,85,0,1,0.18215916,FP
+resnet18_seed2026,ResNet-18,2026.0,88,1,0,0.009345745,FN
+resnet18_seed2026,ResNet-18,2026.0,91,0,1,0.98069876,FP
+resnet18_seed2026,ResNet-18,2026.0,103,0,1,0.99977213,FP
+resnet18_seed2026,ResNet-18,2026.0,112,0,1,0.5606131,FP
+resnet18_seed2026,ResNet-18,2026.0,125,0,1,0.99969137,FP
+resnet18_seed2026,ResNet-18,2026.0,131,0,1,0.9897003,FP
+resnet18_seed2026,ResNet-18,2026.0,133,0,1,0.69896024,FP
+resnet18_seed2026,ResNet-18,2026.0,161,0,1,0.5716602,FP
+resnet18_seed2026,ResNet-18,2026.0,165,0,1,0.9314836,FP
+resnet18_seed2026,ResNet-18,2026.0,185,0,1,0.5455969,FP
+resnet18_seed2026,ResNet-18,2026.0,191,0,1,0.30293867,FP
+resnet18_seed2026,ResNet-18,2026.0,195,0,1,0.975801,FP
+resnet18_seed2026,ResNet-18,2026.0,217,0,1,0.8905232,FP
+resnet18_seed2026,ResNet-18,2026.0,229,0,1,0.86326337,FP
+resnet18_seed2026,ResNet-18,2026.0,232,0,1,0.77487427,FP
+resnet18_seed2026,ResNet-18,2026.0,282,0,1,0.18321528,FP
+resnet18_seed2026,ResNet-18,2026.0,307,0,1,0.99957746,FP
+resnet18_seed2026,ResNet-18,2026.0,317,0,1,0.7437785,FP
+resnet18_seed2026,ResNet-18,2026.0,338,0,1,0.48865095,FP
+resnet18_seed2026,ResNet-18,2026.0,339,0,1,0.59557664,FP
+resnet18_seed2026,ResNet-18,2026.0,349,0,1,0.9031993,FP
+resnet18_seed2026,ResNet-18,2026.0,356,0,1,0.9629354,FP
+resnet18_seed2026,ResNet-18,2026.0,370,0,1,0.9979475,FP
+resnet18_seed2026,ResNet-18,2026.0,377,0,1,0.20419383,FP
+resnet18_seed2026,ResNet-18,2026.0,378,0,1,0.632308,FP
+resnet18_seed2026,ResNet-18,2026.0,380,0,1,0.99848026,FP
+resnet18_seed2026,ResNet-18,2026.0,386,0,1,0.9861559,FP
+resnet18_seed2026,ResNet-18,2026.0,446,0,1,0.34714943,FP
+resnet18_seed2026,ResNet-18,2026.0,463,0,1,0.16090655,FP
+resnet18_seed2026,ResNet-18,2026.0,469,0,1,0.8761501,FP
+resnet18_seed2026,ResNet-18,2026.0,476,0,1,0.97551525,FP
+resnet18_seed2026,ResNet-18,2026.0,485,0,1,0.0792198,FP
+resnet18_seed2026,ResNet-18,2026.0,492,0,1,0.89034814,FP
+resnet18_seed2026,ResNet-18,2026.0,505,0,1,0.9476674,FP
+resnet18_seed2026,ResNet-18,2026.0,510,0,1,0.9948782,FP
+resnet18_seed2026,ResNet-18,2026.0,514,0,1,0.77719307,FP
+resnet18_seed2026,ResNet-18,2026.0,542,0,1,0.10295434,FP
+resnet18_seed2026,ResNet-18,2026.0,548,0,1,0.16083124,FP
+resnet18_seed2026,ResNet-18,2026.0,572,0,1,0.9728345,FP
+resnet18_seed2026,ResNet-18,2026.0,577,0,1,0.9950643,FP
+resnet18_seed2026,ResNet-18,2026.0,593,0,1,0.6352375,FP
+resnet18_seed2026,ResNet-18,2026.0,607,0,1,0.9935126,FP
+resnet18_seed2026,ResNet-18,2026.0,611,0,1,0.9875329,FP
+resnet18_seed2026,ResNet-18,2026.0,620,0,1,0.22194842,FP
+resnet18_seed2026,ResNet-18,2026.0,621,0,1,0.123748735,FP
+resnet18_seed42,ResNet-18,42.0,1,0,1,0.9950271,FP
+resnet18_seed42,ResNet-18,42.0,9,0,1,0.9991314,FP
+resnet18_seed42,ResNet-18,42.0,28,0,1,0.086731024,FP
+resnet18_seed42,ResNet-18,42.0,39,0,1,0.013714907,FP
+resnet18_seed42,ResNet-18,42.0,44,0,1,0.8623059,FP
+resnet18_seed42,ResNet-18,42.0,61,0,1,0.29997388,FP
+resnet18_seed42,ResNet-18,42.0,67,0,1,0.9997497,FP
+resnet18_seed42,ResNet-18,42.0,68,0,1,0.32360953,FP
+resnet18_seed42,ResNet-18,42.0,71,0,1,0.97017515,FP
+resnet18_seed42,ResNet-18,42.0,78,0,1,0.49191645,FP
+resnet18_seed42,ResNet-18,42.0,85,0,1,0.21002476,FP
+resnet18_seed42,ResNet-18,42.0,91,0,1,0.99741566,FP
+resnet18_seed42,ResNet-18,42.0,103,0,1,0.9996012,FP
+resnet18_seed42,ResNet-18,42.0,109,0,1,0.6041133,FP
+resnet18_seed42,ResNet-18,42.0,112,0,1,0.07445828,FP
+resnet18_seed42,ResNet-18,42.0,114,0,1,0.057020713,FP
+resnet18_seed42,ResNet-18,42.0,123,0,1,0.13462734,FP
+resnet18_seed42,ResNet-18,42.0,125,0,1,0.9758331,FP
+resnet18_seed42,ResNet-18,42.0,126,0,1,0.012208248,FP
+resnet18_seed42,ResNet-18,42.0,131,0,1,0.93851566,FP
+resnet18_seed42,ResNet-18,42.0,133,0,1,0.35204837,FP
+resnet18_seed42,ResNet-18,42.0,139,0,1,0.22256184,FP
+resnet18_seed42,ResNet-18,42.0,147,0,1,0.020880582,FP
+resnet18_seed42,ResNet-18,42.0,161,0,1,0.79801255,FP
+resnet18_seed42,ResNet-18,42.0,165,0,1,0.58307105,FP
+resnet18_seed42,ResNet-18,42.0,185,0,1,0.8224613,FP
+resnet18_seed42,ResNet-18,42.0,191,0,1,0.7019298,FP
+resnet18_seed42,ResNet-18,42.0,195,0,1,0.9533771,FP
+resnet18_seed42,ResNet-18,42.0,199,0,1,0.107812,FP
+resnet18_seed42,ResNet-18,42.0,208,0,1,0.20198466,FP
+resnet18_seed42,ResNet-18,42.0,217,0,1,0.54130894,FP
+resnet18_seed42,ResNet-18,42.0,221,0,1,0.030391099,FP
+resnet18_seed42,ResNet-18,42.0,229,0,1,0.52065873,FP
+resnet18_seed42,ResNet-18,42.0,231,0,1,0.10577231,FP
+resnet18_seed42,ResNet-18,42.0,232,0,1,0.3657245,FP
+resnet18_seed42,ResNet-18,42.0,239,0,1,0.037780426,FP
+resnet18_seed42,ResNet-18,42.0,243,0,1,0.13754298,FP
+resnet18_seed42,ResNet-18,42.0,255,0,1,0.020227721,FP
+resnet18_seed42,ResNet-18,42.0,290,0,1,0.026206523,FP
+resnet18_seed42,ResNet-18,42.0,292,0,1,0.012871245,FP
+resnet18_seed42,ResNet-18,42.0,293,0,1,0.19346638,FP
+resnet18_seed42,ResNet-18,42.0,307,0,1,0.99933857,FP
+resnet18_seed42,ResNet-18,42.0,309,0,1,0.6743983,FP
+resnet18_seed42,ResNet-18,42.0,313,0,1,0.05990932,FP
+resnet18_seed42,ResNet-18,42.0,317,0,1,0.11007555,FP
+resnet18_seed42,ResNet-18,42.0,332,0,1,0.011029689,FP
+resnet18_seed42,ResNet-18,42.0,345,0,1,0.040428102,FP
+resnet18_seed42,ResNet-18,42.0,349,0,1,0.5046155,FP
+resnet18_seed42,ResNet-18,42.0,356,0,1,0.06547535,FP
+resnet18_seed42,ResNet-18,42.0,368,0,1,0.48493168,FP
+resnet18_seed42,ResNet-18,42.0,370,0,1,0.99580044,FP
+resnet18_seed42,ResNet-18,42.0,378,0,1,0.5071091,FP
+resnet18_seed42,ResNet-18,42.0,380,0,1,0.9997521,FP
+resnet18_seed42,ResNet-18,42.0,386,0,1,0.87489265,FP
+resnet18_seed42,ResNet-18,42.0,391,0,1,0.037088837,FP
+resnet18_seed42,ResNet-18,42.0,410,0,1,0.09484577,FP
+resnet18_seed42,ResNet-18,42.0,411,0,1,0.31056237,FP
+resnet18_seed42,ResNet-18,42.0,423,0,1,0.7292618,FP
+resnet18_seed42,ResNet-18,42.0,457,0,1,0.0115834,FP
+resnet18_seed42,ResNet-18,42.0,463,0,1,0.011085534,FP
+resnet18_seed42,ResNet-18,42.0,469,0,1,0.07219594,FP
+resnet18_seed42,ResNet-18,42.0,471,0,1,0.013109767,FP
+resnet18_seed42,ResNet-18,42.0,473,0,1,0.10566718,FP
+resnet18_seed42,ResNet-18,42.0,476,0,1,0.97517055,FP
+resnet18_seed42,ResNet-18,42.0,485,0,1,0.18547417,FP
+resnet18_seed42,ResNet-18,42.0,492,0,1,0.045079228,FP
+resnet18_seed42,ResNet-18,42.0,501,0,1,0.024795705,FP
+resnet18_seed42,ResNet-18,42.0,505,0,1,0.99444866,FP
+resnet18_seed42,ResNet-18,42.0,510,0,1,0.998061,FP
+resnet18_seed42,ResNet-18,42.0,514,0,1,0.63297665,FP
+resnet18_seed42,ResNet-18,42.0,523,0,1,0.01895988,FP
+resnet18_seed42,ResNet-18,42.0,535,0,1,0.2673646,FP
+resnet18_seed42,ResNet-18,42.0,542,0,1,0.28247234,FP
+resnet18_seed42,ResNet-18,42.0,548,0,1,0.8855084,FP
+resnet18_seed42,ResNet-18,42.0,553,0,1,0.35466254,FP
+resnet18_seed42,ResNet-18,42.0,565,0,1,0.0834218,FP
+resnet18_seed42,ResNet-18,42.0,572,0,1,0.67531425,FP
+resnet18_seed42,ResNet-18,42.0,575,0,1,0.032493643,FP
+resnet18_seed42,ResNet-18,42.0,577,0,1,0.562917,FP
+resnet18_seed42,ResNet-18,42.0,578,0,1,0.011662747,FP
+resnet18_seed42,ResNet-18,42.0,593,0,1,0.27261785,FP
+resnet18_seed42,ResNet-18,42.0,607,0,1,0.8184054,FP
+resnet18_seed42,ResNet-18,42.0,611,0,1,0.98599756,FP
+resnet18_seed42,ResNet-18,42.0,614,0,1,0.039834093,FP
+resnet18_seed42,ResNet-18,42.0,619,0,1,0.02695453,FP
+resnet18_seed42,ResNet-18,42.0,620,0,1,0.09070261,FP
+resnet18_seed42,ResNet-18,42.0,621,0,1,0.01700026,FP
+support_vector_machine_seed123,Support vector machine,123.0,1,0,1,2.063966060611343,FP
+support_vector_machine_seed123,Support vector machine,123.0,9,0,1,1.7971093544459729,FP
+support_vector_machine_seed123,Support vector machine,123.0,28,0,1,1.3331569142933386,FP
+support_vector_machine_seed123,Support vector machine,123.0,30,0,1,0.6282876071146334,FP
+support_vector_machine_seed123,Support vector machine,123.0,39,0,1,0.6121638544648579,FP
+support_vector_machine_seed123,Support vector machine,123.0,43,0,1,-0.1108021740542991,FP
+support_vector_machine_seed123,Support vector machine,123.0,44,0,1,1.4043303257032635,FP
+support_vector_machine_seed123,Support vector machine,123.0,61,0,1,0.8466974813021461,FP
+support_vector_machine_seed123,Support vector machine,123.0,67,0,1,0.9451875412778366,FP
+support_vector_machine_seed123,Support vector machine,123.0,68,0,1,0.2530775549569758,FP
+support_vector_machine_seed123,Support vector machine,123.0,71,0,1,2.05913026953192,FP
+support_vector_machine_seed123,Support vector machine,123.0,78,0,1,0.5099518818686289,FP
+support_vector_machine_seed123,Support vector machine,123.0,83,0,1,0.0330776340590202,FP
+support_vector_machine_seed123,Support vector machine,123.0,85,0,1,0.0903736831467777,FP
+support_vector_machine_seed123,Support vector machine,123.0,91,0,1,1.4675061637068891,FP
+support_vector_machine_seed123,Support vector machine,123.0,103,0,1,2.2798915417986736,FP
+support_vector_machine_seed123,Support vector machine,123.0,107,0,1,1.3007857678493393,FP
+support_vector_machine_seed123,Support vector machine,123.0,109,0,1,0.7922556195955103,FP
+support_vector_machine_seed123,Support vector machine,123.0,123,0,1,0.9670699977977684,FP
+support_vector_machine_seed123,Support vector machine,123.0,125,0,1,1.6967574563757906,FP
+support_vector_machine_seed123,Support vector machine,123.0,126,0,1,0.5298235310129372,FP
+support_vector_machine_seed123,Support vector machine,123.0,128,0,1,0.0734543420762668,FP
+support_vector_machine_seed123,Support vector machine,123.0,131,0,1,0.6891063760459847,FP
+support_vector_machine_seed123,Support vector machine,123.0,133,0,1,0.2691136063528956,FP
+support_vector_machine_seed123,Support vector machine,123.0,142,0,1,0.1472101336225578,FP
+support_vector_machine_seed123,Support vector machine,123.0,146,0,1,0.1307769312204982,FP
+support_vector_machine_seed123,Support vector machine,123.0,147,0,1,0.7215958399438158,FP
+support_vector_machine_seed123,Support vector machine,123.0,150,0,1,0.7525702289851629,FP
+support_vector_machine_seed123,Support vector machine,123.0,161,0,1,0.5946658071019478,FP
+support_vector_machine_seed123,Support vector machine,123.0,164,0,1,0.7719975453280212,FP
+support_vector_machine_seed123,Support vector machine,123.0,165,0,1,-0.0723786661074698,FP
+support_vector_machine_seed123,Support vector machine,123.0,179,0,1,0.6640971040768426,FP
+support_vector_machine_seed123,Support vector machine,123.0,185,0,1,0.9207401498485188,FP
+support_vector_machine_seed123,Support vector machine,123.0,195,0,1,1.9190567497864173,FP
+support_vector_machine_seed123,Support vector machine,123.0,199,0,1,0.9203474126100016,FP
+support_vector_machine_seed123,Support vector machine,123.0,208,0,1,0.7458881019256489,FP
+support_vector_machine_seed123,Support vector machine,123.0,210,0,1,-0.104537946343607,FP
+support_vector_machine_seed123,Support vector machine,123.0,217,0,1,0.1164742547612241,FP
+support_vector_machine_seed123,Support vector machine,123.0,229,0,1,1.4530186999171215,FP
+support_vector_machine_seed123,Support vector machine,123.0,231,0,1,-0.0910261962454228,FP
+support_vector_machine_seed123,Support vector machine,123.0,232,0,1,0.0050309974848098,FP
+support_vector_machine_seed123,Support vector machine,123.0,239,0,1,1.0779607082131752,FP
+support_vector_machine_seed123,Support vector machine,123.0,248,1,0,-0.427047207450641,FN
+support_vector_machine_seed123,Support vector machine,123.0,273,0,1,0.2266576880215574,FP
+support_vector_machine_seed123,Support vector machine,123.0,280,0,1,0.009693536345573,FP
+support_vector_machine_seed123,Support vector machine,123.0,293,0,1,-0.0899685975957861,FP
+support_vector_machine_seed123,Support vector machine,123.0,307,0,1,1.478179013414396,FP
+support_vector_machine_seed123,Support vector machine,123.0,309,0,1,0.7132397111312716,FP
+support_vector_machine_seed123,Support vector machine,123.0,312,0,1,0.2673791686869973,FP
+support_vector_machine_seed123,Support vector machine,123.0,313,0,1,0.4411809646459523,FP
+support_vector_machine_seed123,Support vector machine,123.0,317,0,1,0.7525956813410859,FP
+support_vector_machine_seed123,Support vector machine,123.0,332,0,1,0.9958864654094972,FP
+support_vector_machine_seed123,Support vector machine,123.0,338,0,1,0.1283388920941287,FP
+support_vector_machine_seed123,Support vector machine,123.0,339,0,1,0.6491428071059298,FP
+support_vector_machine_seed123,Support vector machine,123.0,349,0,1,0.7230362841082717,FP
+support_vector_machine_seed123,Support vector machine,123.0,356,0,1,1.4711290897959926,FP
+support_vector_machine_seed123,Support vector machine,123.0,368,0,1,0.4313716110350848,FP
+support_vector_machine_seed123,Support vector machine,123.0,370,0,1,2.215875921107098,FP
+support_vector_machine_seed123,Support vector machine,123.0,377,0,1,0.1496008861985126,FP
+support_vector_machine_seed123,Support vector machine,123.0,378,0,1,1.3206504115063702,FP
+support_vector_machine_seed123,Support vector machine,123.0,380,0,1,1.892401920638508,FP
+support_vector_machine_seed123,Support vector machine,123.0,381,1,0,-0.5965706945987891,FN
+support_vector_machine_seed123,Support vector machine,123.0,386,0,1,0.6685865003630399,FP
+support_vector_machine_seed123,Support vector machine,123.0,390,0,1,0.0443365364339469,FP
+support_vector_machine_seed123,Support vector machine,123.0,391,0,1,0.0748663083941786,FP
+support_vector_machine_seed123,Support vector machine,123.0,394,0,1,-0.0245242282352177,FP
+support_vector_machine_seed123,Support vector machine,123.0,423,0,1,1.553788557421098,FP
+support_vector_machine_seed123,Support vector machine,123.0,428,0,1,0.2941250019720315,FP
+support_vector_machine_seed123,Support vector machine,123.0,441,0,1,-0.0689559747739787,FP
+support_vector_machine_seed123,Support vector machine,123.0,446,0,1,0.3561938782407875,FP
+support_vector_machine_seed123,Support vector machine,123.0,456,0,1,0.0413998068182585,FP
+support_vector_machine_seed123,Support vector machine,123.0,457,0,1,0.6452029932129951,FP
+support_vector_machine_seed123,Support vector machine,123.0,463,0,1,0.5516168485870514,FP
+support_vector_machine_seed123,Support vector machine,123.0,469,0,1,0.5678896202368554,FP
+support_vector_machine_seed123,Support vector machine,123.0,471,0,1,0.3452695020299456,FP
+support_vector_machine_seed123,Support vector machine,123.0,476,0,1,2.040346055012752,FP
+support_vector_machine_seed123,Support vector machine,123.0,485,0,1,0.7652046996999178,FP
+support_vector_machine_seed123,Support vector machine,123.0,492,0,1,1.290488664359162,FP
+support_vector_machine_seed123,Support vector machine,123.0,505,0,1,2.302937743406264,FP
+support_vector_machine_seed123,Support vector machine,123.0,510,0,1,1.953146163764585,FP
+support_vector_machine_seed123,Support vector machine,123.0,514,0,1,0.5599958515077728,FP
+support_vector_machine_seed123,Support vector machine,123.0,523,0,1,0.6345443156006673,FP
+support_vector_machine_seed123,Support vector machine,123.0,529,0,1,-0.0774413660892282,FP
+support_vector_machine_seed123,Support vector machine,123.0,533,1,0,-0.5273607350585965,FN
+support_vector_machine_seed123,Support vector machine,123.0,535,0,1,0.8032716255348874,FP
+support_vector_machine_seed123,Support vector machine,123.0,540,0,1,-0.0627421506041026,FP
+support_vector_machine_seed123,Support vector machine,123.0,542,0,1,1.33267358419727,FP
+support_vector_machine_seed123,Support vector machine,123.0,548,0,1,1.2712614637841688,FP
+support_vector_machine_seed123,Support vector machine,123.0,553,0,1,0.2824838100647218,FP
+support_vector_machine_seed123,Support vector machine,123.0,572,0,1,0.6268573734233395,FP
+support_vector_machine_seed123,Support vector machine,123.0,577,0,1,1.6091630943486777,FP
+support_vector_machine_seed123,Support vector machine,123.0,578,0,1,-0.1097785276397973,FP
+support_vector_machine_seed123,Support vector machine,123.0,588,0,1,-0.0239725400882501,FP
+support_vector_machine_seed123,Support vector machine,123.0,593,0,1,-0.0348883350138903,FP
+support_vector_machine_seed123,Support vector machine,123.0,595,0,1,0.422057858375481,FP
+support_vector_machine_seed123,Support vector machine,123.0,607,0,1,2.3161200683884595,FP
+support_vector_machine_seed123,Support vector machine,123.0,611,0,1,1.7262311645901314,FP
+support_vector_machine_seed123,Support vector machine,123.0,620,0,1,0.2853912778288198,FP
+support_vector_machine_seed123,Support vector machine,123.0,622,0,1,0.8569392951691961,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,1,0,1,2.063966060611343,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,9,0,1,1.7971093544459729,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,28,0,1,1.3331569142933386,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,30,0,1,0.6282876071146334,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,39,0,1,0.6121638544648579,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,43,0,1,-0.1108021740542991,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,44,0,1,1.4043303257032635,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,61,0,1,0.8466974813021461,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,67,0,1,0.9451875412778366,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,68,0,1,0.2530775549569758,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,71,0,1,2.05913026953192,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,78,0,1,0.5099518818686289,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,83,0,1,0.0330776340590202,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,85,0,1,0.0903736831467777,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,91,0,1,1.4675061637068891,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,103,0,1,2.2798915417986736,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,107,0,1,1.3007857678493393,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,109,0,1,0.7922556195955103,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,123,0,1,0.9670699977977684,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,125,0,1,1.6967574563757906,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,126,0,1,0.5298235310129372,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,128,0,1,0.0734543420762668,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,131,0,1,0.6891063760459847,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,133,0,1,0.2691136063528956,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,142,0,1,0.1472101336225578,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,146,0,1,0.1307769312204982,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,147,0,1,0.7215958399438158,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,150,0,1,0.7525702289851629,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,161,0,1,0.5946658071019478,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,164,0,1,0.7719975453280212,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,165,0,1,-0.0723786661074698,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,179,0,1,0.6640971040768426,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,185,0,1,0.9207401498485188,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,195,0,1,1.9190567497864173,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,199,0,1,0.9203474126100016,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,208,0,1,0.7458881019256489,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,210,0,1,-0.104537946343607,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,217,0,1,0.1164742547612241,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,229,0,1,1.4530186999171215,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,231,0,1,-0.0910261962454228,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,232,0,1,0.0050309974848098,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,239,0,1,1.0779607082131752,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,248,1,0,-0.427047207450641,FN
+support_vector_machine_seed2026,Support vector machine,2026.0,273,0,1,0.2266576880215574,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,280,0,1,0.009693536345573,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,293,0,1,-0.0899685975957861,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,307,0,1,1.478179013414396,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,309,0,1,0.7132397111312716,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,312,0,1,0.2673791686869973,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,313,0,1,0.4411809646459523,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,317,0,1,0.7525956813410859,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,332,0,1,0.9958864654094972,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,338,0,1,0.1283388920941287,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,339,0,1,0.6491428071059298,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,349,0,1,0.7230362841082717,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,356,0,1,1.4711290897959926,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,368,0,1,0.4313716110350848,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,370,0,1,2.215875921107098,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,377,0,1,0.1496008861985126,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,378,0,1,1.3206504115063702,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,380,0,1,1.892401920638508,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,381,1,0,-0.5965706945987891,FN
+support_vector_machine_seed2026,Support vector machine,2026.0,386,0,1,0.6685865003630399,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,390,0,1,0.0443365364339469,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,391,0,1,0.0748663083941786,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,394,0,1,-0.0245242282352177,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,423,0,1,1.553788557421098,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,428,0,1,0.2941250019720315,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,441,0,1,-0.0689559747739787,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,446,0,1,0.3561938782407875,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,456,0,1,0.0413998068182585,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,457,0,1,0.6452029932129951,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,463,0,1,0.5516168485870514,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,469,0,1,0.5678896202368554,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,471,0,1,0.3452695020299456,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,476,0,1,2.040346055012752,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,485,0,1,0.7652046996999178,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,492,0,1,1.290488664359162,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,505,0,1,2.302937743406264,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,510,0,1,1.953146163764585,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,514,0,1,0.5599958515077728,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,523,0,1,0.6345443156006673,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,529,0,1,-0.0774413660892282,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,533,1,0,-0.5273607350585965,FN
+support_vector_machine_seed2026,Support vector machine,2026.0,535,0,1,0.8032716255348874,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,540,0,1,-0.0627421506041026,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,542,0,1,1.33267358419727,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,548,0,1,1.2712614637841688,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,553,0,1,0.2824838100647218,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,572,0,1,0.6268573734233395,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,577,0,1,1.6091630943486777,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,578,0,1,-0.1097785276397973,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,588,0,1,-0.0239725400882501,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,593,0,1,-0.0348883350138903,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,595,0,1,0.422057858375481,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,607,0,1,2.3161200683884595,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,611,0,1,1.7262311645901314,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,620,0,1,0.2853912778288198,FP
+support_vector_machine_seed2026,Support vector machine,2026.0,622,0,1,0.8569392951691961,FP
+support_vector_machine_seed42,Support vector machine,42.0,1,0,1,2.063966060611343,FP
+support_vector_machine_seed42,Support vector machine,42.0,9,0,1,1.7971093544459729,FP
+support_vector_machine_seed42,Support vector machine,42.0,28,0,1,1.3331569142933386,FP
+support_vector_machine_seed42,Support vector machine,42.0,30,0,1,0.6282876071146334,FP
+support_vector_machine_seed42,Support vector machine,42.0,39,0,1,0.6121638544648579,FP
+support_vector_machine_seed42,Support vector machine,42.0,43,0,1,-0.1108021740542991,FP
+support_vector_machine_seed42,Support vector machine,42.0,44,0,1,1.4043303257032635,FP
+support_vector_machine_seed42,Support vector machine,42.0,61,0,1,0.8466974813021461,FP
+support_vector_machine_seed42,Support vector machine,42.0,67,0,1,0.9451875412778366,FP
+support_vector_machine_seed42,Support vector machine,42.0,68,0,1,0.2530775549569758,FP
+support_vector_machine_seed42,Support vector machine,42.0,71,0,1,2.05913026953192,FP
+support_vector_machine_seed42,Support vector machine,42.0,78,0,1,0.5099518818686289,FP
+support_vector_machine_seed42,Support vector machine,42.0,83,0,1,0.0330776340590202,FP
+support_vector_machine_seed42,Support vector machine,42.0,85,0,1,0.0903736831467777,FP
+support_vector_machine_seed42,Support vector machine,42.0,91,0,1,1.4675061637068891,FP
+support_vector_machine_seed42,Support vector machine,42.0,103,0,1,2.2798915417986736,FP
+support_vector_machine_seed42,Support vector machine,42.0,107,0,1,1.3007857678493393,FP
+support_vector_machine_seed42,Support vector machine,42.0,109,0,1,0.7922556195955103,FP
+support_vector_machine_seed42,Support vector machine,42.0,123,0,1,0.9670699977977684,FP
+support_vector_machine_seed42,Support vector machine,42.0,125,0,1,1.6967574563757906,FP
+support_vector_machine_seed42,Support vector machine,42.0,126,0,1,0.5298235310129372,FP
+support_vector_machine_seed42,Support vector machine,42.0,128,0,1,0.0734543420762668,FP
+support_vector_machine_seed42,Support vector machine,42.0,131,0,1,0.6891063760459847,FP
+support_vector_machine_seed42,Support vector machine,42.0,133,0,1,0.2691136063528956,FP
+support_vector_machine_seed42,Support vector machine,42.0,142,0,1,0.1472101336225578,FP
+support_vector_machine_seed42,Support vector machine,42.0,146,0,1,0.1307769312204982,FP
+support_vector_machine_seed42,Support vector machine,42.0,147,0,1,0.7215958399438158,FP
+support_vector_machine_seed42,Support vector machine,42.0,150,0,1,0.7525702289851629,FP
+support_vector_machine_seed42,Support vector machine,42.0,161,0,1,0.5946658071019478,FP
+support_vector_machine_seed42,Support vector machine,42.0,164,0,1,0.7719975453280212,FP
+support_vector_machine_seed42,Support vector machine,42.0,165,0,1,-0.0723786661074698,FP
+support_vector_machine_seed42,Support vector machine,42.0,179,0,1,0.6640971040768426,FP
+support_vector_machine_seed42,Support vector machine,42.0,185,0,1,0.9207401498485188,FP
+support_vector_machine_seed42,Support vector machine,42.0,195,0,1,1.9190567497864173,FP
+support_vector_machine_seed42,Support vector machine,42.0,199,0,1,0.9203474126100016,FP
+support_vector_machine_seed42,Support vector machine,42.0,208,0,1,0.7458881019256489,FP
+support_vector_machine_seed42,Support vector machine,42.0,210,0,1,-0.104537946343607,FP
+support_vector_machine_seed42,Support vector machine,42.0,217,0,1,0.1164742547612241,FP
+support_vector_machine_seed42,Support vector machine,42.0,229,0,1,1.4530186999171215,FP
+support_vector_machine_seed42,Support vector machine,42.0,231,0,1,-0.0910261962454228,FP
+support_vector_machine_seed42,Support vector machine,42.0,232,0,1,0.0050309974848098,FP
+support_vector_machine_seed42,Support vector machine,42.0,239,0,1,1.0779607082131752,FP
+support_vector_machine_seed42,Support vector machine,42.0,248,1,0,-0.427047207450641,FN
+support_vector_machine_seed42,Support vector machine,42.0,273,0,1,0.2266576880215574,FP
+support_vector_machine_seed42,Support vector machine,42.0,280,0,1,0.009693536345573,FP
+support_vector_machine_seed42,Support vector machine,42.0,293,0,1,-0.0899685975957861,FP
+support_vector_machine_seed42,Support vector machine,42.0,307,0,1,1.478179013414396,FP
+support_vector_machine_seed42,Support vector machine,42.0,309,0,1,0.7132397111312716,FP
+support_vector_machine_seed42,Support vector machine,42.0,312,0,1,0.2673791686869973,FP
+support_vector_machine_seed42,Support vector machine,42.0,313,0,1,0.4411809646459523,FP
+support_vector_machine_seed42,Support vector machine,42.0,317,0,1,0.7525956813410859,FP
+support_vector_machine_seed42,Support vector machine,42.0,332,0,1,0.9958864654094972,FP
+support_vector_machine_seed42,Support vector machine,42.0,338,0,1,0.1283388920941287,FP
+support_vector_machine_seed42,Support vector machine,42.0,339,0,1,0.6491428071059298,FP
+support_vector_machine_seed42,Support vector machine,42.0,349,0,1,0.7230362841082717,FP
+support_vector_machine_seed42,Support vector machine,42.0,356,0,1,1.4711290897959926,FP
+support_vector_machine_seed42,Support vector machine,42.0,368,0,1,0.4313716110350848,FP
+support_vector_machine_seed42,Support vector machine,42.0,370,0,1,2.215875921107098,FP
+support_vector_machine_seed42,Support vector machine,42.0,377,0,1,0.1496008861985126,FP
+support_vector_machine_seed42,Support vector machine,42.0,378,0,1,1.3206504115063702,FP
+support_vector_machine_seed42,Support vector machine,42.0,380,0,1,1.892401920638508,FP
+support_vector_machine_seed42,Support vector machine,42.0,381,1,0,-0.5965706945987891,FN
+support_vector_machine_seed42,Support vector machine,42.0,386,0,1,0.6685865003630399,FP
+support_vector_machine_seed42,Support vector machine,42.0,390,0,1,0.0443365364339469,FP
+support_vector_machine_seed42,Support vector machine,42.0,391,0,1,0.0748663083941786,FP
+support_vector_machine_seed42,Support vector machine,42.0,394,0,1,-0.0245242282352177,FP
+support_vector_machine_seed42,Support vector machine,42.0,423,0,1,1.553788557421098,FP
+support_vector_machine_seed42,Support vector machine,42.0,428,0,1,0.2941250019720315,FP
+support_vector_machine_seed42,Support vector machine,42.0,441,0,1,-0.0689559747739787,FP
+support_vector_machine_seed42,Support vector machine,42.0,446,0,1,0.3561938782407875,FP
+support_vector_machine_seed42,Support vector machine,42.0,456,0,1,0.0413998068182585,FP
+support_vector_machine_seed42,Support vector machine,42.0,457,0,1,0.6452029932129951,FP
+support_vector_machine_seed42,Support vector machine,42.0,463,0,1,0.5516168485870514,FP
+support_vector_machine_seed42,Support vector machine,42.0,469,0,1,0.5678896202368554,FP
+support_vector_machine_seed42,Support vector machine,42.0,471,0,1,0.3452695020299456,FP
+support_vector_machine_seed42,Support vector machine,42.0,476,0,1,2.040346055012752,FP
+support_vector_machine_seed42,Support vector machine,42.0,485,0,1,0.7652046996999178,FP
+support_vector_machine_seed42,Support vector machine,42.0,492,0,1,1.290488664359162,FP
+support_vector_machine_seed42,Support vector machine,42.0,505,0,1,2.302937743406264,FP
+support_vector_machine_seed42,Support vector machine,42.0,510,0,1,1.953146163764585,FP
+support_vector_machine_seed42,Support vector machine,42.0,514,0,1,0.5599958515077728,FP
+support_vector_machine_seed42,Support vector machine,42.0,523,0,1,0.6345443156006673,FP
+support_vector_machine_seed42,Support vector machine,42.0,529,0,1,-0.0774413660892282,FP
+support_vector_machine_seed42,Support vector machine,42.0,533,1,0,-0.5273607350585965,FN
+support_vector_machine_seed42,Support vector machine,42.0,535,0,1,0.8032716255348874,FP
+support_vector_machine_seed42,Support vector machine,42.0,540,0,1,-0.0627421506041026,FP
+support_vector_machine_seed42,Support vector machine,42.0,542,0,1,1.33267358419727,FP
+support_vector_machine_seed42,Support vector machine,42.0,548,0,1,1.2712614637841688,FP
+support_vector_machine_seed42,Support vector machine,42.0,553,0,1,0.2824838100647218,FP
+support_vector_machine_seed42,Support vector machine,42.0,572,0,1,0.6268573734233395,FP
+support_vector_machine_seed42,Support vector machine,42.0,577,0,1,1.6091630943486777,FP
+support_vector_machine_seed42,Support vector machine,42.0,578,0,1,-0.1097785276397973,FP
+support_vector_machine_seed42,Support vector machine,42.0,588,0,1,-0.0239725400882501,FP
+support_vector_machine_seed42,Support vector machine,42.0,593,0,1,-0.0348883350138903,FP
+support_vector_machine_seed42,Support vector machine,42.0,595,0,1,0.422057858375481,FP
+support_vector_machine_seed42,Support vector machine,42.0,607,0,1,2.3161200683884595,FP
+support_vector_machine_seed42,Support vector machine,42.0,611,0,1,1.7262311645901314,FP
+support_vector_machine_seed42,Support vector machine,42.0,620,0,1,0.2853912778288198,FP
+support_vector_machine_seed42,Support vector machine,42.0,622,0,1,0.8569392951691961,FP
