@@ -1,0 +1,10 @@
+# Training environment (Google Colab, Tesla T4 GPU) - versions recorded by the notebook at run time
+# Python 3.13.16
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+scikit-learn==1.6.1
+# Not recorded at run time in Colab (taken from the shared preprocessing requirements.txt):
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+joblib==1.6.0
